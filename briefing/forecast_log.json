@@ -9201,38 +9201,6 @@
       "logged_at": "2026-11-20"
     },
     {
-      "ticker": "AIXA.DE",
-      "horizon": 5,
-      "price_at_log": 29.42,
-      "pred_return_pct": 1.934,
-      "prob_up": 0.3847,
-      "logged_at": "2026-11-21"
-    },
-    {
-      "ticker": "BESI.AS",
-      "horizon": 5,
-      "price_at_log": 142.7,
-      "pred_return_pct": 2.239,
-      "prob_up": 0.4438,
-      "logged_at": "2026-11-21"
-    },
-    {
-      "ticker": "IQE.L",
-      "horizon": 5,
-      "price_at_log": 25.8,
-      "pred_return_pct": 5.945,
-      "prob_up": 0.4345,
-      "logged_at": "2026-11-21"
-    },
-    {
-      "ticker": "LPK.DE",
-      "horizon": 5,
-      "price_at_log": 6.92,
-      "pred_return_pct": 0.874,
-      "prob_up": 0.2347,
-      "logged_at": "2026-11-21"
-    },
-    {
       "ticker": "AAPL",
       "horizon": 10,
       "price_at_log": 349.08,
@@ -13775,6 +13743,38 @@
       "pred_return_pct": -0.164,
       "prob_up": 0.5033,
       "logged_at": "2026-11-29"
+    },
+    {
+      "ticker": "AIXA.DE",
+      "horizon": 5,
+      "price_at_log": 27.82,
+      "pred_return_pct": 0.812,
+      "prob_up": 0.5654,
+      "logged_at": "2026-11-30"
+    },
+    {
+      "ticker": "BESI.AS",
+      "horizon": 5,
+      "price_at_log": 144.45,
+      "pred_return_pct": -0.429,
+      "prob_up": 0.5005,
+      "logged_at": "2026-11-30"
+    },
+    {
+      "ticker": "IQE.L",
+      "horizon": 5,
+      "price_at_log": 27.65,
+      "pred_return_pct": 1.615,
+      "prob_up": 0.5255,
+      "logged_at": "2026-11-30"
+    },
+    {
+      "ticker": "LPK.DE",
+      "horizon": 5,
+      "price_at_log": 8.0,
+      "pred_return_pct": 0.593,
+      "prob_up": 0.5543,
+      "logged_at": "2026-11-30"
     }
   ],
   "resolved": [
@@ -39816,6 +39816,58 @@
       "actual_return_pct": 0.133,
       "direction_correct": true,
       "classifier_correct": true
+    },
+    {
+      "ticker": "AIXA.DE",
+      "horizon": 5,
+      "price_at_log": 29.42,
+      "pred_return_pct": 1.934,
+      "prob_up": 0.3847,
+      "logged_at": "2026-11-21",
+      "resolved_at": "2026-11-30",
+      "price_at_resolution": 27.82,
+      "actual_return_pct": -5.438,
+      "direction_correct": false,
+      "classifier_correct": true
+    },
+    {
+      "ticker": "BESI.AS",
+      "horizon": 5,
+      "price_at_log": 142.7,
+      "pred_return_pct": 2.239,
+      "prob_up": 0.4438,
+      "logged_at": "2026-11-21",
+      "resolved_at": "2026-11-30",
+      "price_at_resolution": 144.45,
+      "actual_return_pct": 1.226,
+      "direction_correct": true,
+      "classifier_correct": false
+    },
+    {
+      "ticker": "IQE.L",
+      "horizon": 5,
+      "price_at_log": 25.8,
+      "pred_return_pct": 5.945,
+      "prob_up": 0.4345,
+      "logged_at": "2026-11-21",
+      "resolved_at": "2026-11-30",
+      "price_at_resolution": 27.65,
+      "actual_return_pct": 7.171,
+      "direction_correct": true,
+      "classifier_correct": false
+    },
+    {
+      "ticker": "LPK.DE",
+      "horizon": 5,
+      "price_at_log": 6.92,
+      "pred_return_pct": 0.874,
+      "prob_up": 0.2347,
+      "logged_at": "2026-11-21",
+      "resolved_at": "2026-11-30",
+      "price_at_resolution": 8.0,
+      "actual_return_pct": 15.607,
+      "direction_correct": true,
+      "classifier_correct": false
     }
   ]
 }
