@@ -6889,14 +6889,6 @@
       "logged_at": "2026-10-25"
     },
     {
-      "ticker": "SNDK",
-      "horizon": 10,
-      "price_at_log": 835.06,
-      "pred_return_pct": 11.192,
-      "prob_up": 0.6515,
-      "logged_at": "2026-11-08"
-    },
-    {
       "ticker": "AAPL",
       "horizon": 15,
       "price_at_log": 356.27,
@@ -9191,14 +9183,6 @@
       "pred_return_pct": -2.017,
       "prob_up": 0.3614,
       "logged_at": "2026-11-17"
-    },
-    {
-      "ticker": "SNDK",
-      "horizon": 5,
-      "price_at_log": 94.395,
-      "pred_return_pct": 5.582,
-      "prob_up": 0.6266,
-      "logged_at": "2026-11-20"
     },
     {
       "ticker": "AAPL",
@@ -13775,6 +13759,22 @@
       "pred_return_pct": 0.593,
       "prob_up": 0.5543,
       "logged_at": "2026-11-30"
+    },
+    {
+      "ticker": "SNDK",
+      "horizon": 5,
+      "price_at_log": 91.43,
+      "pred_return_pct": 1.134,
+      "prob_up": 0.3646,
+      "logged_at": "2026-12-01"
+    },
+    {
+      "ticker": "SNDK",
+      "horizon": 10,
+      "price_at_log": 91.43,
+      "pred_return_pct": -0.281,
+      "prob_up": 0.4048,
+      "logged_at": "2026-12-01"
     }
   ],
   "resolved": [
@@ -39867,6 +39867,32 @@
       "price_at_resolution": 8.0,
       "actual_return_pct": 15.607,
       "direction_correct": true,
+      "classifier_correct": false
+    },
+    {
+      "ticker": "SNDK",
+      "horizon": 10,
+      "price_at_log": 835.06,
+      "pred_return_pct": 11.192,
+      "prob_up": 0.6515,
+      "logged_at": "2026-11-08",
+      "resolved_at": "2026-12-01",
+      "price_at_resolution": 91.43,
+      "actual_return_pct": -89.051,
+      "direction_correct": false,
+      "classifier_correct": false
+    },
+    {
+      "ticker": "SNDK",
+      "horizon": 5,
+      "price_at_log": 94.395,
+      "pred_return_pct": 5.582,
+      "prob_up": 0.6266,
+      "logged_at": "2026-11-20",
+      "resolved_at": "2026-12-01",
+      "price_at_resolution": 91.43,
+      "actual_return_pct": -3.141,
+      "direction_correct": false,
       "classifier_correct": false
     }
   ]
