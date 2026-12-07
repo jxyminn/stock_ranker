@@ -1,18 +1,937 @@
 {
-  "generated_at": "2026-12-06T10:28:22.473729+00:00",
+  "generated_at": "2026-12-07T11:35:57.360996+00:00",
   "tickers_covered": 287,
   "tickers_skipped": [],
   "models_available": true,
   "is_first_run": false,
   "notable": [
     {
+      "ticker": "MNTS",
+      "name": "Momentus Inc.",
+      "price": 1.92,
+      "day_chg_pct": -4.0,
+      "notes": [
+        "10d forecast moved -3.7pp overnight (now +0.2%)",
+        "15d forecast moved -7.7pp overnight (now +5.7%)",
+        "30d forecast moved -3.0pp overnight (now +19.3%)",
+        "50d forecast moved +5.2pp overnight (now +32.6%)",
+        "200d forecast moved +58.0pp overnight (now +88.9%)",
+        "notably positive headlines (score +0.44)"
+      ]
+    },
+    {
+      "ticker": "RGTI",
+      "name": "Rigetti Computing, Inc.",
+      "price": 10.675,
+      "day_chg_pct": -11.264,
+      "notes": [
+        "15d forecast moved +3.1pp overnight (now +2.1%)",
+        "30d forecast moved +3.6pp overnight (now +7.6%)",
+        "50d forecast moved +6.9pp overnight (now +13.6%)",
+        "50d chance-of-gain moved -9pp overnight (now 58%)",
+        "200d forecast moved +4.4pp overnight (now +6.1%)",
+        "notably positive headlines (score +0.38)"
+      ]
+    },
+    {
+      "ticker": "INFQ",
+      "name": "Infleqtion, Inc.",
+      "price": 9.19,
+      "day_chg_pct": -9.01,
+      "notes": [
+        "10d forecast moved -4.3pp overnight (now -1.7%)",
+        "30d forecast moved +13.4pp overnight (now +5.6%)",
+        "30d chance-of-gain moved +8pp overnight (now 46%)",
+        "50d forecast moved +3.6pp overnight (now +4.0%)",
+        "50d chance-of-gain moved +14pp overnight (now 50%)",
+        "200d forecast moved +14.0pp overnight (now +16.4%)"
+      ]
+    },
+    {
+      "ticker": "AMS",
+      "name": "American Shared Hospital Services",
+      "price": 0.98,
+      "day_chg_pct": -1.01,
+      "notes": [
+        "15d forecast moved -4.3pp overnight (now -0.6%)",
+        "15d chance-of-gain moved -10pp overnight (now 41%)",
+        "50d forecast moved +12.6pp overnight (now +24.4%)",
+        "200d forecast moved -96.0pp overnight (now +7.6%)",
+        "200d chance-of-gain moved -47pp overnight (now 21%)"
+      ]
+    },
+    {
+      "ticker": "LASR",
+      "name": "nLIGHT, Inc.",
+      "price": 39.9,
+      "day_chg_pct": -7.058,
+      "notes": [
+        "30d forecast moved +3.1pp overnight (now +4.8%)",
+        "50d forecast moved +11.6pp overnight (now +15.9%)",
+        "200d forecast moved -11.9pp overnight (now +8.1%)",
+        "200d chance-of-gain moved -9pp overnight (now 38%)",
+        "notably positive headlines (score +0.58)"
+      ]
+    },
+    {
+      "ticker": "LPK.DE",
+      "name": "LPKF Laser & Electronics SE",
+      "price": 8.1,
+      "day_chg_pct": 0.998,
+      "notes": [
+        "10d chance-of-gain moved -10pp overnight (now 42%)",
+        "30d chance-of-gain moved -12pp overnight (now 43%)",
+        "50d forecast moved -7.2pp overnight (now +1.2%)",
+        "200d forecast moved -3.6pp overnight (now -18.4%)",
+        "200d chance-of-gain moved -22pp overnight (now 18%)"
+      ]
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase Global, Inc.",
+      "price": 91.32,
+      "day_chg_pct": -6.223,
+      "notes": [
+        "30d forecast moved +3.0pp overnight (now +8.6%)",
+        "30d chance-of-gain moved +10pp overnight (now 57%)",
+        "50d forecast moved +16.6pp overnight (now +24.2%)",
+        "200d forecast moved -17.8pp overnight (now -36.2%)",
+        "200d chance-of-gain moved -15pp overnight (now 32%)"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "price": 727.08,
+      "day_chg_pct": -4.47,
+      "notes": [
+        "10d forecast moved -3.9pp overnight (now +2.3%)",
+        "50d forecast moved +5.6pp overnight (now +12.3%)",
+        "50d chance-of-gain moved -14pp overnight (now 46%)",
+        "200d forecast moved -4.1pp overnight (now -39.9%)"
+      ]
+    },
+    {
+      "ticker": "IQE.L",
+      "name": "IQE plc",
+      "price": 26.8,
+      "day_chg_pct": -1.107,
+      "notes": [
+        "50d forecast moved +4.2pp overnight (now +6.3%)",
+        "50d chance-of-gain moved -8pp overnight (now 50%)",
+        "200d forecast moved +18.6pp overnight (now +16.5%)",
+        "200d chance-of-gain moved -15pp overnight (now 14%)"
+      ]
+    },
+    {
+      "ticker": "STEM",
+      "name": "Stem, Inc.",
+      "price": 1.57,
+      "day_chg_pct": 1.29,
+      "notes": [
+        "5d chance-of-gain moved +8pp overnight (now 44%)",
+        "30d forecast moved -6.0pp overnight (now +15.0%)",
+        "200d forecast moved +10.9pp overnight (now +46.0%)",
+        "200d chance-of-gain moved -21pp overnight (now 47%)"
+      ]
+    },
+    {
+      "ticker": "MVST",
+      "name": "Microvast Holdings, Inc.",
+      "price": 0.434,
+      "day_chg_pct": -0.687,
+      "notes": [
+        "15d forecast moved +3.3pp overnight (now -5.0%)",
+        "15d chance-of-gain moved -9pp overnight (now 37%)",
+        "50d chance-of-gain moved +11pp overnight (now 42%)",
+        "200d forecast moved -3.3pp overnight (now +187.2%)"
+      ]
+    },
+    {
+      "ticker": "RDWR",
+      "name": "Radware Ltd.",
+      "price": 42.65,
+      "day_chg_pct": 4.791,
+      "notes": [
+        "50d forecast moved +3.7pp overnight (now +0.8%)",
+        "50d chance-of-gain moved +8pp overnight (now 55%)",
+        "200d forecast moved +5.3pp overnight (now +17.1%)",
+        "within 0.0% of its all-time high"
+      ]
+    },
+    {
+      "ticker": "APP",
+      "name": "AppLovin Corporation",
+      "price": 387.49,
+      "day_chg_pct": -3.328,
+      "notes": [
+        "15d chance-of-gain moved -9pp overnight (now 34%)",
+        "50d forecast moved +4.5pp overnight (now -15.8%)",
+        "200d forecast moved -6.5pp overnight (now -25.6%)",
+        "notably positive headlines (score +0.50)"
+      ]
+    },
+    {
+      "ticker": "RCAT",
+      "name": "Red Cat Holdings, Inc.",
+      "price": 2.36,
+      "day_chg_pct": -7.813,
+      "notes": [
+        "10d forecast moved -3.9pp overnight (now -9.9%)",
+        "15d forecast moved -3.8pp overnight (now -12.6%)",
+        "30d forecast moved +7.3pp overnight (now -4.0%)",
+        "200d forecast moved -53.1pp overnight (now -5.7%)"
+      ]
+    },
+    {
+      "ticker": "NNE",
+      "name": "NANO Nuclear Energy Inc.",
+      "price": 8.57,
+      "day_chg_pct": -13.956,
+      "notes": [
+        "15d forecast moved -3.9pp overnight (now -3.8%)",
+        "30d forecast moved -6.1pp overnight (now +3.3%)",
+        "50d forecast moved +4.1pp overnight (now +12.9%)",
+        "200d forecast moved -13.2pp overnight (now -17.0%)"
+      ]
+    },
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy Corporation",
+      "price": 215.51,
+      "day_chg_pct": -5.137,
+      "notes": [
+        "10d forecast moved -3.3pp overnight (now -2.2%)",
+        "50d forecast moved -3.4pp overnight (now -2.6%)",
+        "200d forecast moved -42.7pp overnight (now +6.6%)",
+        "notably positive headlines (score +0.40)"
+      ]
+    },
+    {
       "ticker": "COST",
       "name": "Costco Wholesale Corporation",
       "price": 1105.04,
       "day_chg_pct": 0.893,
       "notes": [
+        "15d chance-of-gain moved -8pp overnight (now 43%)",
+        "200d chance-of-gain moved -9pp overnight (now 31%)",
         "earnings in 7 days",
         "within 0.0% of its all-time high"
+      ]
+    },
+    {
+      "ticker": "BTCI",
+      "name": "NEOS ETF Trust - NEOS Bitcoin High Income ETF",
+      "price": 19.22,
+      "day_chg_pct": -6.88,
+      "notes": [
+        "15d forecast moved -3.0pp overnight (now -0.9%)",
+        "50d forecast moved +3.8pp overnight (now +1.5%)",
+        "200d forecast moved +4.1pp overnight (now -18.8%)",
+        "notably positive headlines (score +0.61)"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "price": 317.18,
+      "day_chg_pct": -7.818,
+      "notes": [
+        "50d forecast moved +3.9pp overnight (now +1.7%)",
+        "200d forecast moved +6.6pp overnight (now -6.6%)",
+        "earnings in 6 days"
+      ]
+    },
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Limited",
+      "price": 85.38,
+      "day_chg_pct": -2.154,
+      "notes": [
+        "50d forecast moved +3.9pp overnight (now +4.8%)",
+        "200d forecast moved -10.0pp overnight (now -2.6%)",
+        "notably negative headlines (score -0.48)"
+      ]
+    },
+    {
+      "ticker": "NVTS",
+      "name": "Navitas Semiconductor Corporation",
+      "price": 8.09,
+      "day_chg_pct": -7.437,
+      "notes": [
+        "30d forecast moved +5.3pp overnight (now +7.9%)",
+        "50d forecast moved -10.3pp overnight (now +4.4%)",
+        "200d forecast moved -3.6pp overnight (now -12.1%)"
+      ]
+    },
+    {
+      "ticker": "AAOI",
+      "name": "Applied Optoelectronics, Inc.",
+      "price": 39.25,
+      "day_chg_pct": -10.245,
+      "notes": [
+        "50d chance-of-gain moved +11pp overnight (now 56%)",
+        "200d forecast moved +12.3pp overnight (now -5.4%)",
+        "200d chance-of-gain moved -9pp overnight (now 26%)"
+      ]
+    },
+    {
+      "ticker": "PENG",
+      "name": "Penguin Solutions, Inc.",
+      "price": 43.8,
+      "day_chg_pct": -5.583,
+      "notes": [
+        "50d forecast moved +6.7pp overnight (now +17.8%)",
+        "200d forecast moved -7.8pp overnight (now -18.4%)",
+        "notably positive headlines (score +0.41)"
+      ]
+    },
+    {
+      "ticker": "IREN",
+      "name": "IREN Limited",
+      "price": 14.48,
+      "day_chg_pct": -11.166,
+      "notes": [
+        "15d forecast moved -4.3pp overnight (now -5.5%)",
+        "30d forecast moved +5.2pp overnight (now +6.3%)",
+        "50d forecast moved -3.2pp overnight (now +1.7%)"
+      ]
+    },
+    {
+      "ticker": "EOSE",
+      "name": "Eos Energy Enterprises, Inc.",
+      "price": 1.69,
+      "day_chg_pct": -7.65,
+      "notes": [
+        "30d forecast moved +4.0pp overnight (now +24.3%)",
+        "200d forecast moved +33.4pp overnight (now +39.6%)",
+        "notably positive headlines (score +0.51)"
+      ]
+    },
+    {
+      "ticker": "FLNC",
+      "name": "Fluence Energy, Inc.",
+      "price": 5.19,
+      "day_chg_pct": -6.655,
+      "notes": [
+        "30d forecast moved +4.1pp overnight (now -3.3%)",
+        "50d chance-of-gain moved -14pp overnight (now 30%)",
+        "200d forecast moved +4.9pp overnight (now -19.9%)"
+      ]
+    },
+    {
+      "ticker": "FROG",
+      "name": "JFrog Ltd.",
+      "price": 120.1,
+      "day_chg_pct": 0.806,
+      "notes": [
+        "30d chance-of-gain moved +8pp overnight (now 59%)",
+        "50d forecast moved +5.4pp overnight (now +2.1%)",
+        "200d forecast moved -29.6pp overnight (now +12.7%)"
+      ]
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike Holdings, Inc.",
+      "price": 267.31,
+      "day_chg_pct": -1.587,
+      "notes": [
+        "50d forecast moved +5.9pp overnight (now +8.3%)",
+        "200d forecast moved -6.9pp overnight (now -2.6%)",
+        "200d chance-of-gain moved +9pp overnight (now 51%)"
+      ]
+    },
+    {
+      "ticker": "INTU",
+      "name": "Intuit Inc.",
+      "price": 276.65,
+      "day_chg_pct": 1.519,
+      "notes": [
+        "50d forecast moved +5.9pp overnight (now -0.3%)",
+        "200d forecast moved +19.2pp overnight (now +4.6%)",
+        "200d chance-of-gain moved -19pp overnight (now 32%)"
+      ]
+    },
+    {
+      "ticker": "PATH",
+      "name": "UiPath, Inc.",
+      "price": 10.44,
+      "day_chg_pct": -8.501,
+      "notes": [
+        "50d forecast moved -3.1pp overnight (now +1.4%)",
+        "50d chance-of-gain moved -11pp overnight (now 55%)",
+        "200d forecast moved -14.0pp overnight (now +4.5%)"
+      ]
+    },
+    {
+      "ticker": "UMAC",
+      "name": "Unusual Machines, Inc.",
+      "price": 11.57,
+      "day_chg_pct": -16.522,
+      "notes": [
+        "15d forecast moved +3.4pp overnight (now +4.1%)",
+        "30d forecast moved +3.8pp overnight (now +3.7%)",
+        "200d forecast moved -4.2pp overnight (now -0.6%)"
+      ]
+    },
+    {
+      "ticker": "AVAV",
+      "name": "AeroVironment, Inc.",
+      "price": 104.06,
+      "day_chg_pct": -4.233,
+      "notes": [
+        "30d chance-of-gain moved +10pp overnight (now 49%)",
+        "50d forecast moved +11.1pp overnight (now +4.9%)",
+        "earnings in 5 days"
+      ]
+    },
+    {
+      "ticker": "KTOS",
+      "name": "Kratos Defense & Security Solutions, Inc.",
+      "price": 30.89,
+      "day_chg_pct": -3.919,
+      "notes": [
+        "30d forecast moved +4.2pp overnight (now +2.6%)",
+        "200d forecast moved +5.8pp overnight (now -23.4%)",
+        "notably positive headlines (score +0.63)"
+      ]
+    },
+    {
+      "ticker": "JOBY",
+      "name": "Joby Aviation, Inc.",
+      "price": 3.74,
+      "day_chg_pct": -5.076,
+      "notes": [
+        "30d forecast moved +5.0pp overnight (now +7.4%)",
+        "50d forecast moved +4.1pp overnight (now +14.5%)",
+        "200d forecast moved +7.9pp overnight (now +11.3%)"
+      ]
+    },
+    {
+      "ticker": "PL",
+      "name": "Planet Labs PBC",
+      "price": 11.31,
+      "day_chg_pct": -7.219,
+      "notes": [
+        "50d chance-of-gain moved -8pp overnight (now 39%)",
+        "200d forecast moved +5.6pp overnight (now -19.6%)",
+        "earnings in 7 days"
+      ]
+    },
+    {
+      "ticker": "OUST",
+      "name": "Ouster, Inc.",
+      "price": 31.49,
+      "day_chg_pct": -7.681,
+      "notes": [
+        "50d forecast moved -4.7pp overnight (now +2.8%)",
+        "200d forecast moved -7.0pp overnight (now +12.4%)",
+        "notably positive headlines (score +0.39)"
+      ]
+    },
+    {
+      "ticker": "CPNG",
+      "name": "Coupang, Inc.",
+      "price": 16.19,
+      "day_chg_pct": -2.938,
+      "notes": [
+        "30d forecast moved +3.5pp overnight (now +5.7%)",
+        "50d forecast moved +4.6pp overnight (now +3.1%)",
+        "200d forecast moved -9.5pp overnight (now +16.0%)"
+      ]
+    },
+    {
+      "ticker": "CRBP",
+      "name": "Corbus Pharmaceuticals Holdings, Inc.",
+      "price": 3.0,
+      "day_chg_pct": -7.407,
+      "notes": [
+        "30d forecast moved +6.4pp overnight (now +3.0%)",
+        "50d forecast moved +8.7pp overnight (now +13.2%)",
+        "200d forecast moved +11.3pp overnight (now +33.0%)"
+      ]
+    },
+    {
+      "ticker": "WM",
+      "name": "Waste Management, Inc.",
+      "price": 244.42,
+      "day_chg_pct": 1.346,
+      "notes": [
+        "50d forecast moved +3.2pp overnight (now +0.8%)",
+        "200d chance-of-gain moved +13pp overnight (now 49%)",
+        "within 0.8% of its all-time high"
+      ]
+    },
+    {
+      "ticker": "BAC",
+      "name": "Bank of America Corporation",
+      "price": 46.8,
+      "day_chg_pct": -0.784,
+      "notes": [
+        "50d forecast moved +3.5pp overnight (now +6.7%)",
+        "50d chance-of-gain moved -11pp overnight (now 60%)",
+        "200d forecast moved -5.4pp overnight (now +0.5%)"
+      ]
+    },
+    {
+      "ticker": "TE",
+      "name": "T1 Energy Inc.",
+      "price": 1.36,
+      "day_chg_pct": -9.333,
+      "notes": [
+        "10d forecast moved -3.4pp overnight (now -9.6%)",
+        "50d forecast moved +4.7pp overnight (now +28.7%)",
+        "200d forecast moved -22.6pp overnight (now +55.9%)"
+      ]
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "price": 281.75,
+      "day_chg_pct": -2.082,
+      "notes": [
+        "30d chance-of-gain moved -8pp overnight (now 56%)",
+        "200d forecast moved +25.3pp overnight (now +6.4%)"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "price": 451.14,
+      "day_chg_pct": -8.011,
+      "notes": [
+        "50d forecast moved +5.9pp overnight (now +6.5%)",
+        "200d forecast moved +4.4pp overnight (now -24.9%)"
+      ]
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings plc",
+      "price": 161.39,
+      "day_chg_pct": -10.154,
+      "notes": [
+        "30d forecast moved -7.1pp overnight (now +4.6%)",
+        "200d chance-of-gain moved -13pp overnight (now 20%)"
+      ]
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "price": 1323.35,
+      "day_chg_pct": -3.279,
+      "notes": [
+        "50d forecast moved +4.5pp overnight (now +5.0%)",
+        "200d forecast moved -5.9pp overnight (now -8.0%)"
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology, Inc.",
+      "price": 151.91,
+      "day_chg_pct": -5.909,
+      "notes": [
+        "10d chance-of-gain moved -10pp overnight (now 47%)",
+        "200d forecast moved +4.5pp overnight (now -26.5%)"
+      ]
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate Technology Holdings plc",
+      "price": 543.12,
+      "day_chg_pct": -6.631,
+      "notes": [
+        "30d forecast moved +3.3pp overnight (now -1.5%)",
+        "30d chance-of-gain moved +9pp overnight (now 49%)"
+      ]
+    },
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "price": 102.46,
+      "day_chg_pct": 1.325,
+      "notes": [
+        "30d forecast moved -13.8pp overnight (now -9.5%)",
+        "200d forecast moved +4.9pp overnight (now -53.3%)"
+      ]
+    },
+    {
+      "ticker": "VIAV",
+      "name": "Viavi Solutions Inc.",
+      "price": 30.95,
+      "day_chg_pct": -6.269,
+      "notes": [
+        "200d forecast moved +11.2pp overnight (now -1.9%)",
+        "notably positive headlines (score +0.37)"
+      ]
+    },
+    {
+      "ticker": "CRDO",
+      "name": "Credo Technology Group Holding Ltd",
+      "price": 102.25,
+      "day_chg_pct": -9.952,
+      "notes": [
+        "30d forecast moved -3.6pp overnight (now +5.9%)",
+        "200d forecast moved +5.2pp overnight (now -10.8%)"
+      ]
+    },
+    {
+      "ticker": "FN",
+      "name": "Fabrinet",
+      "price": 323.13,
+      "day_chg_pct": -10.468,
+      "notes": [
+        "10d forecast moved -3.2pp overnight (now -2.0%)",
+        "200d forecast moved +4.0pp overnight (now -28.1%)"
+      ]
+    },
+    {
+      "ticker": "MTSI",
+      "name": "MACOM Technology Solutions Holdings, Inc.",
+      "price": 226.35,
+      "day_chg_pct": -8.675,
+      "notes": [
+        "200d forecast moved +14.8pp overnight (now -13.4%)",
+        "200d chance-of-gain moved +12pp overnight (now 38%)"
+      ]
+    },
+    {
+      "ticker": "NVT",
+      "name": "nVent Electric plc",
+      "price": 112.09,
+      "day_chg_pct": -5.129,
+      "notes": [
+        "50d chance-of-gain moved -8pp overnight (now 50%)",
+        "200d forecast moved -19.8pp overnight (now -13.0%)"
+      ]
+    },
+    {
+      "ticker": "ENVX",
+      "name": "Enovix Corporation",
+      "price": 1.18,
+      "day_chg_pct": -1.667,
+      "notes": [
+        "10d forecast moved -4.0pp overnight (now -6.5%)",
+        "15d forecast moved -3.4pp overnight (now -3.8%)"
+      ]
+    },
+    {
+      "ticker": "MOD",
+      "name": "Modexus Solutions, Inc.",
+      "price": 142.59,
+      "day_chg_pct": -3.662,
+      "notes": [
+        "50d forecast moved -3.7pp overnight (now -1.1%)",
+        "200d forecast moved +31.2pp overnight (now -18.8%)"
+      ]
+    },
+    {
+      "ticker": "QS",
+      "name": "QuantumScape Corporation",
+      "price": 3.2,
+      "day_chg_pct": -7.781,
+      "notes": [
+        "50d forecast moved +3.3pp overnight (now +10.6%)",
+        "200d forecast moved -10.4pp overnight (now +5.9%)"
+      ]
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "price": 180.23,
+      "day_chg_pct": -1.449,
+      "notes": [
+        "50d forecast moved +3.4pp overnight (now +3.6%)",
+        "200d forecast moved +7.9pp overnight (now -9.3%)"
+      ]
+    },
+    {
+      "ticker": "PD",
+      "name": "PagerDuty, Inc.",
+      "price": 15.54,
+      "day_chg_pct": 5.786,
+      "notes": [
+        "5d chance-of-gain moved +9pp overnight (now 51%)",
+        "200d forecast moved +4.9pp overnight (now +54.2%)"
+      ]
+    },
+    {
+      "ticker": "FSLY",
+      "name": "Fastly, Inc.",
+      "price": 19.85,
+      "day_chg_pct": 3.332,
+      "notes": [
+        "200d forecast moved -15.4pp overnight (now -9.7%)",
+        "notably positive headlines (score +0.42)"
+      ]
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "price": 466.61,
+      "day_chg_pct": 1.018,
+      "notes": [
+        "50d forecast moved +4.1pp overnight (now +1.0%)",
+        "200d forecast moved +3.9pp overnight (now -2.8%)"
+      ]
+    },
+    {
+      "ticker": "OKTA",
+      "name": "Okta, Inc.",
+      "price": 228.41,
+      "day_chg_pct": -1.62,
+      "notes": [
+        "50d forecast moved +3.5pp overnight (now +1.2%)",
+        "200d forecast moved -6.5pp overnight (now +5.5%)"
+      ]
+    },
+    {
+      "ticker": "RBRK",
+      "name": "RBRK",
+      "price": 122.65,
+      "day_chg_pct": 3.293,
+      "notes": [
+        "200d forecast moved +11.1pp overnight (now +13.2%)",
+        "200d chance-of-gain moved +22pp overnight (now 68%)"
+      ]
+    },
+    {
+      "ticker": "CHKP",
+      "name": "Check Point Software Technologies Ltd.",
+      "price": 181.75,
+      "day_chg_pct": 3.103,
+      "notes": [
+        "50d chance-of-gain moved +9pp overnight (now 66%)",
+        "notably positive headlines (score +0.41)"
+      ]
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe Inc.",
+      "price": 218.6,
+      "day_chg_pct": 0.363,
+      "notes": [
+        "200d forecast moved +4.4pp overnight (now +4.4%)",
+        "earnings in 6 days"
+      ]
+    },
+    {
+      "ticker": "NTAP",
+      "name": "NetApp, Inc.",
+      "price": 172.42,
+      "day_chg_pct": -1.581,
+      "notes": [
+        "200d forecast moved -5.2pp overnight (now -8.3%)",
+        "notably positive headlines (score +0.38)"
+      ]
+    },
+    {
+      "ticker": "DRO.AX",
+      "name": "DroneShield Limited",
+      "price": 1.29,
+      "day_chg_pct": -11.34,
+      "notes": [
+        "15d chance-of-gain moved -8pp overnight (now 43%)",
+        "200d forecast moved +21.9pp overnight (now +26.8%)"
+      ]
+    },
+    {
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies Corp.",
+      "price": 132.01,
+      "day_chg_pct": -4.851,
+      "notes": [
+        "50d forecast moved +3.7pp overnight (now +0.5%)",
+        "200d forecast moved -10.8pp overnight (now -35.5%)"
+      ]
+    },
+    {
+      "ticker": "OKLO",
+      "name": "Oklo Inc.",
+      "price": 19.76,
+      "day_chg_pct": -13.028,
+      "notes": [
+        "15d forecast moved -3.8pp overnight (now -7.0%)",
+        "200d forecast moved +13.6pp overnight (now -15.3%)"
+      ]
+    },
+    {
+      "ticker": "SMR",
+      "name": "NuScale Power Corporation",
+      "price": 3.56,
+      "day_chg_pct": -8.951,
+      "notes": [
+        "50d forecast moved +6.3pp overnight (now +8.5%)",
+        "200d chance-of-gain moved -8pp overnight (now 31%)"
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "name": "NextEra Energy, Inc.",
+      "price": 87.44,
+      "day_chg_pct": 0.0,
+      "notes": [
+        "50d forecast moved +3.0pp overnight (now +1.9%)",
+        "notably positive headlines (score +0.51)"
+      ]
+    },
+    {
+      "ticker": "CCJ",
+      "name": "Cameco Corporation",
+      "price": 66.05,
+      "day_chg_pct": -2.968,
+      "notes": [
+        "50d chance-of-gain moved -8pp overnight (now 46%)",
+        "200d forecast moved -11.0pp overnight (now -22.6%)"
+      ]
+    },
+    {
+      "ticker": "FIX",
+      "name": "Comfort Systems USA, Inc.",
+      "price": 1183.17,
+      "day_chg_pct": -5.397,
+      "notes": [
+        "30d forecast moved +3.1pp overnight (now +4.8%)",
+        "50d forecast moved +3.7pp overnight (now -3.0%)"
+      ]
+    },
+    {
+      "ticker": "SALQF",
+      "name": "Atlas Salt Inc.",
+      "price": 0.9363,
+      "day_chg_pct": -2.466,
+      "notes": [
+        "200d chance-of-gain moved -9pp overnight (now 29%)",
+        "notably positive headlines (score +0.44)"
+      ]
+    },
+    {
+      "ticker": "IONQ",
+      "name": "IonQ, Inc.",
+      "price": 30.99,
+      "day_chg_pct": -10.537,
+      "notes": [
+        "200d forecast moved +20.3pp overnight (now +7.2%)",
+        "200d chance-of-gain moved +11pp overnight (now 52%)"
+      ]
+    },
+    {
+      "ticker": "QUBT",
+      "name": "Quantum Computing Inc.",
+      "price": 5.63,
+      "day_chg_pct": -9.34,
+      "notes": [
+        "200d forecast moved +9.7pp overnight (now +16.6%)",
+        "notably positive headlines (score +0.37)"
+      ]
+    },
+    {
+      "ticker": "XPEV",
+      "name": "XPeng Inc.",
+      "price": 8.07,
+      "day_chg_pct": -2.063,
+      "notes": [
+        "15d forecast moved -3.6pp overnight (now -2.3%)",
+        "200d forecast moved +4.1pp overnight (now +13.9%)"
+      ]
+    },
+    {
+      "ticker": "CRCL",
+      "name": "Circle Internet Group",
+      "price": 44.7,
+      "day_chg_pct": -1.995,
+      "notes": [
+        "50d forecast moved +5.3pp overnight (now +9.3%)",
+        "200d forecast moved -3.7pp overnight (now -42.8%)"
+      ]
+    },
+    {
+      "ticker": "MARA",
+      "name": "MARA Holdings, Inc.",
+      "price": 5.08,
+      "day_chg_pct": -12.715,
+      "notes": [
+        "200d forecast moved +5.3pp overnight (now +23.9%)",
+        "200d chance-of-gain moved -9pp overnight (now 38%)"
+      ]
+    },
+    {
+      "ticker": "UNH",
+      "name": "UnitedHealth Group Incorporated",
+      "price": 362.16,
+      "day_chg_pct": -0.223,
+      "notes": [
+        "50d forecast moved +3.1pp overnight (now +6.3%)",
+        "200d chance-of-gain moved +12pp overnight (now 55%)"
+      ]
+    },
+    {
+      "ticker": "ADPT",
+      "name": "Adaptive Biotechnologies Corporation",
+      "price": 31.01,
+      "day_chg_pct": -0.481,
+      "notes": [
+        "50d forecast moved +3.1pp overnight (now +5.9%)",
+        "200d forecast moved -4.0pp overnight (now +15.9%)"
+      ]
+    },
+    {
+      "ticker": "CRSP",
+      "name": "CRISPR Therapeutics AG",
+      "price": 46.23,
+      "day_chg_pct": -2.2,
+      "notes": [
+        "50d forecast moved +4.0pp overnight (now -2.2%)",
+        "200d forecast moved +4.5pp overnight (now -4.3%)"
+      ]
+    },
+    {
+      "ticker": "MELI",
+      "name": "MercadoLibre, Inc.",
+      "price": 1479.54,
+      "day_chg_pct": -1.133,
+      "notes": [
+        "30d forecast moved +3.0pp overnight (now +3.4%)",
+        "50d forecast moved +3.8pp overnight (now +4.1%)"
+      ]
+    },
+    {
+      "ticker": "BRK-B",
+      "name": "Berkshire Hathaway Inc.",
+      "price": 581.95,
+      "day_chg_pct": 1.304,
+      "notes": [
+        "50d chance-of-gain moved +13pp overnight (now 55%)",
+        "within 1.9% of its all-time high"
+      ]
+    },
+    {
+      "ticker": "ABBNY",
+      "name": "ABB Ltd",
+      "price": 82.78,
+      "day_chg_pct": -1.382,
+      "notes": [
+        "50d forecast moved +3.2pp overnight (now +11.2%)",
+        "200d forecast moved -4.1pp overnight (now +8.3%)"
+      ]
+    },
+    {
+      "ticker": "SDY",
+      "name": "State Street SPDR S&P Dividend ETF",
+      "price": 164.72,
+      "day_chg_pct": 0.274,
+      "notes": [
+        "50d chance-of-gain moved +9pp overnight (now 59%)",
+        "within 0.2% of its all-time high"
+      ]
+    },
+    {
+      "ticker": "VOO",
+      "name": "Vanguard S&P 500 ETF",
+      "price": 669.37,
+      "day_chg_pct": -1.488,
+      "notes": [
+        "200d forecast moved +4.6pp overnight (now -4.9%)",
+        "notably positive headlines (score +0.38)"
       ]
     },
     {
@@ -26,12 +945,66 @@
       ]
     },
     {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "price": 317.18,
-      "day_chg_pct": -7.818,
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "price": 285.39,
+      "day_chg_pct": -2.167,
       "notes": [
-        "earnings in 6 days"
+        "200d forecast moved -5.6pp overnight (now -15.2%)"
+      ]
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "price": 625.7,
+      "day_chg_pct": -0.288,
+      "notes": [
+        "30d chance-of-gain moved -9pp overnight (now 37%)"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "price": 138.81,
+      "day_chg_pct": -7.81,
+      "notes": [
+        "200d forecast moved +7.6pp overnight (now -4.1%)"
+      ]
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix, Inc.",
+      "price": 57.98,
+      "day_chg_pct": -3.011,
+      "notes": [
+        "50d forecast moved +3.0pp overnight (now +3.4%)"
+      ]
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel Corporation",
+      "price": 58.51,
+      "day_chg_pct": -7.215,
+      "notes": [
+        "200d forecast moved +3.9pp overnight (now -8.6%)"
+      ]
+    },
+    {
+      "ticker": "AMKR",
+      "name": "Amkor Technology, Inc.",
+      "price": 33.31,
+      "day_chg_pct": -8.085,
+      "notes": [
+        "50d forecast moved +3.0pp overnight (now +7.1%)"
+      ]
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "price": 244.3,
+      "day_chg_pct": -9.532,
+      "notes": [
+        "200d forecast moved +9.6pp overnight (now -18.7%)"
       ]
     },
     {
@@ -40,34 +1013,169 @@
       "price": 577.87,
       "day_chg_pct": -5.675,
       "notes": [
-        "notably negative headlines (score -0.35)"
+        "30d forecast moved +5.6pp overnight (now -1.0%)"
       ]
     },
     {
-      "ticker": "VIAV",
-      "name": "Viavi Solutions Inc.",
-      "price": 30.95,
-      "day_chg_pct": -6.269,
+      "ticker": "ALAB",
+      "name": "Astera Labs, Inc.",
+      "price": 201.43,
+      "day_chg_pct": -7.389,
       "notes": [
-        "notably positive headlines (score +0.37)"
+        "200d forecast moved +15.9pp overnight (now -20.2%)"
       ]
     },
     {
-      "ticker": "PENG",
-      "name": "Penguin Solutions, Inc.",
-      "price": 43.8,
-      "day_chg_pct": -5.583,
+      "ticker": "AEHR",
+      "name": "Aehr Test Systems, Inc.",
+      "price": 51.43,
+      "day_chg_pct": -10.056,
       "notes": [
-        "notably positive headlines (score +0.41)"
+        "50d forecast moved -3.2pp overnight (now +3.6%)"
       ]
     },
     {
-      "ticker": "LASR",
-      "name": "nLIGHT, Inc.",
-      "price": 39.9,
-      "day_chg_pct": -7.058,
+      "ticker": "AXTI",
+      "name": "AXT, Inc.",
+      "price": 36.7,
+      "day_chg_pct": -11.288,
       "notes": [
-        "notably positive headlines (score +0.58)"
+        "200d forecast moved -9.6pp overnight (now -30.4%)"
+      ]
+    },
+    {
+      "ticker": "SKHY",
+      "name": "SK hynix Inc.",
+      "price": 132.32,
+      "day_chg_pct": -5.768,
+      "notes": [
+        "200d forecast moved +8.3pp overnight (now -3.9%)"
+      ]
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials, Inc.",
+      "price": 321.6,
+      "day_chg_pct": -6.533,
+      "notes": [
+        "200d forecast moved +6.5pp overnight (now -5.9%)"
+      ]
+    },
+    {
+      "ticker": "ASM",
+      "name": "Avino Silver & Gold Mines Ltd.",
+      "price": 4.17,
+      "day_chg_pct": 0.24,
+      "notes": [
+        "200d chance-of-gain moved +9pp overnight (now 66%)"
+      ]
+    },
+    {
+      "ticker": "FORM",
+      "name": "FormFactor, Inc.",
+      "price": 79.83,
+      "day_chg_pct": -7.849,
+      "notes": [
+        "200d forecast moved +10.3pp overnight (now -16.6%)"
+      ]
+    },
+    {
+      "ticker": "GLW",
+      "name": "Corning Incorporated",
+      "price": 112.93,
+      "day_chg_pct": -5.601,
+      "notes": [
+        "200d forecast moved +6.0pp overnight (now -8.9%)"
+      ]
+    },
+    {
+      "ticker": "IPGP",
+      "name": "IPG Photonics Corporation",
+      "price": 67.84,
+      "day_chg_pct": -6.544,
+      "notes": [
+        "200d forecast moved -9.2pp overnight (now -14.7%)"
+      ]
+    },
+    {
+      "ticker": "TER",
+      "name": "Teradyne, Inc.",
+      "price": 235.6,
+      "day_chg_pct": -7.579,
+      "notes": [
+        "200d forecast moved +3.9pp overnight (now -13.8%)"
+      ]
+    },
+    {
+      "ticker": "AIXA.DE",
+      "name": "AIXTRON SE",
+      "price": 28.25,
+      "day_chg_pct": -1.499,
+      "notes": [
+        "200d forecast moved -3.5pp overnight (now +3.9%)"
+      ]
+    },
+    {
+      "ticker": "BESI.AS",
+      "name": "BE Semiconductor Industries N.V.",
+      "price": 140.95,
+      "day_chg_pct": -1.053,
+      "notes": [
+        "200d forecast moved -4.6pp overnight (now -3.6%)"
+      ]
+    },
+    {
+      "ticker": "VRT",
+      "name": "Vertiv Holdings Co",
+      "price": 191.54,
+      "day_chg_pct": -6.811,
+      "notes": [
+        "200d forecast moved -37.9pp overnight (now -18.1%)"
+      ]
+    },
+    {
+      "ticker": "NBIS",
+      "name": "NBIS",
+      "price": 101.65,
+      "day_chg_pct": -11.493,
+      "notes": [
+        "30d forecast moved +4.9pp overnight (now -3.6%)"
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "name": "CoreWeave, Inc.",
+      "price": 47.94,
+      "day_chg_pct": -12.23,
+      "notes": [
+        "200d forecast moved +20.3pp overnight (now +22.7%)"
+      ]
+    },
+    {
+      "ticker": "APLD",
+      "name": "Applied Digital Corporation",
+      "price": 14.49,
+      "day_chg_pct": -10.39,
+      "notes": [
+        "200d forecast moved -6.6pp overnight (now -6.1%)"
+      ]
+    },
+    {
+      "ticker": "CIFR",
+      "name": "Cipher Digital Inc.",
+      "price": 7.0,
+      "day_chg_pct": -5.277,
+      "notes": [
+        "50d forecast moved +4.7pp overnight (now +5.0%)"
+      ]
+    },
+    {
+      "ticker": "SMCI",
+      "name": "Super Micro Computer, Inc.",
+      "price": 24.53,
+      "day_chg_pct": -5.399,
+      "notes": [
+        "50d chance-of-gain moved -9pp overnight (now 48%)"
       ]
     },
     {
@@ -80,21 +1188,12 @@
       ]
     },
     {
-      "ticker": "EOSE",
-      "name": "Eos Energy Enterprises, Inc.",
-      "price": 1.69,
-      "day_chg_pct": -7.65,
+      "ticker": "ETN",
+      "name": "Eaton Corporation plc",
+      "price": 342.78,
+      "day_chg_pct": -3.716,
       "notes": [
-        "notably positive headlines (score +0.51)"
-      ]
-    },
-    {
-      "ticker": "MOD",
-      "name": "Modexus Solutions, Inc.",
-      "price": 142.59,
-      "day_chg_pct": -3.662,
-      "notes": [
-        "notably positive headlines (score +0.49)"
+        "200d chance-of-gain moved +8pp overnight (now 46%)"
       ]
     },
     {
@@ -107,48 +1206,75 @@
       ]
     },
     {
-      "ticker": "GTLB",
-      "name": "GitLab Inc.",
-      "price": 53.54,
-      "day_chg_pct": -1.108,
+      "ticker": "DELL",
+      "name": "Dell Technologies Inc.",
+      "price": 355.17,
+      "day_chg_pct": -5.585,
       "notes": [
-        "notably positive headlines (score +0.38)"
+        "200d forecast moved +7.2pp overnight (now -34.8%)"
       ]
     },
     {
-      "ticker": "FSLY",
-      "name": "Fastly, Inc.",
-      "price": 19.85,
-      "day_chg_pct": 3.332,
+      "ticker": "HUT",
+      "name": "Hut 8 Corp.",
+      "price": 59.13,
+      "day_chg_pct": -7.969,
       "notes": [
-        "notably positive headlines (score +0.42)"
+        "30d forecast moved +3.3pp overnight (now +2.1%)"
       ]
     },
     {
-      "ticker": "RDWR",
-      "name": "Radware Ltd.",
-      "price": 42.65,
-      "day_chg_pct": 4.791,
+      "ticker": "SLDP",
+      "name": "Solid Power, Inc.",
+      "price": 1.74,
+      "day_chg_pct": -6.952,
       "notes": [
-        "within 0.0% of its all-time high"
+        "200d forecast moved -10.2pp overnight (now +42.4%)"
       ]
     },
     {
-      "ticker": "CHKP",
-      "name": "Check Point Software Technologies Ltd.",
-      "price": 181.75,
-      "day_chg_pct": 3.103,
+      "ticker": "NOW",
+      "name": "ServiceNow, Inc.",
+      "price": 84.46,
+      "day_chg_pct": -3.749,
       "notes": [
-        "notably positive headlines (score +0.41)"
+        "50d forecast moved +4.3pp overnight (now +4.6%)"
       ]
     },
     {
-      "ticker": "ADBE",
-      "name": "Adobe Inc.",
-      "price": 218.6,
-      "day_chg_pct": 0.363,
+      "ticker": "MDB",
+      "name": "MongoDB, Inc.",
+      "price": 260.09,
+      "day_chg_pct": 0.027,
       "notes": [
-        "earnings in 6 days"
+        "200d forecast moved +11.0pp overnight (now -14.7%)"
+      ]
+    },
+    {
+      "ticker": "DDOG",
+      "name": "Datadog, Inc.",
+      "price": 186.54,
+      "day_chg_pct": -2.094,
+      "notes": [
+        "200d forecast moved -22.3pp overnight (now -28.8%)"
+      ]
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet, Inc.",
+      "price": 178.25,
+      "day_chg_pct": 8.306,
+      "notes": [
+        "200d forecast moved -5.1pp overnight (now -4.8%)"
+      ]
+    },
+    {
+      "ticker": "ZS",
+      "name": "Zscaler, Inc.",
+      "price": 296.94,
+      "day_chg_pct": -1.919,
+      "notes": [
+        "200d forecast moved -5.6pp overnight (now -1.3%)"
       ]
     },
     {
@@ -179,48 +1305,75 @@
       ]
     },
     {
-      "ticker": "AVAV",
-      "name": "AeroVironment, Inc.",
-      "price": 104.06,
-      "day_chg_pct": -4.233,
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc.",
+      "price": 177.92,
+      "day_chg_pct": -2.118,
       "notes": [
-        "earnings in 5 days"
+        "200d forecast moved +3.3pp overnight (now -4.6%)"
       ]
     },
     {
-      "ticker": "KTOS",
-      "name": "Kratos Defense & Security Solutions, Inc.",
-      "price": 30.89,
-      "day_chg_pct": -3.919,
+      "ticker": "RKLB",
+      "name": "Rocket Lab Corporation",
+      "price": 55.93,
+      "day_chg_pct": -6.985,
       "notes": [
-        "notably positive headlines (score +0.63)"
+        "200d forecast moved -4.5pp overnight (now -29.7%)"
       ]
     },
     {
-      "ticker": "PL",
-      "name": "Planet Labs PBC",
-      "price": 11.31,
-      "day_chg_pct": -7.219,
+      "ticker": "LUNR",
+      "name": "Intuitive Machines, Inc.",
+      "price": 10.47,
+      "day_chg_pct": -6.851,
       "notes": [
-        "earnings in 7 days"
+        "200d forecast moved -13.4pp overnight (now -7.5%)"
       ]
     },
     {
-      "ticker": "MNTS",
-      "name": "Momentus Inc.",
-      "price": 1.92,
-      "day_chg_pct": -4.0,
+      "ticker": "RDW",
+      "name": "Redwire Corporation",
+      "price": 6.86,
+      "day_chg_pct": -6.54,
       "notes": [
-        "notably positive headlines (score +0.44)"
+        "200d forecast moved -11.1pp overnight (now -24.9%)"
       ]
     },
     {
-      "ticker": "OUST",
-      "name": "Ouster, Inc.",
-      "price": 31.49,
-      "day_chg_pct": -7.681,
+      "ticker": "ONDS",
+      "name": "Ondas Inc.",
+      "price": 4.34,
+      "day_chg_pct": -2.472,
       "notes": [
-        "notably positive headlines (score +0.39)"
+        "200d forecast moved -4.5pp overnight (now -1.4%)"
+      ]
+    },
+    {
+      "ticker": "IRDM",
+      "name": "Iridium Communications Inc.",
+      "price": 45.72,
+      "day_chg_pct": -1.783,
+      "notes": [
+        "200d chance-of-gain moved +9pp overnight (now 58%)"
+      ]
+    },
+    {
+      "ticker": "SPCE",
+      "name": "Virgin Galactic Holdings, Inc.",
+      "price": 1.33,
+      "day_chg_pct": -1.481,
+      "notes": [
+        "50d chance-of-gain moved -10pp overnight (now 41%)"
+      ]
+    },
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova Inc.",
+      "price": 785.17,
+      "day_chg_pct": -6.682,
+      "notes": [
+        "200d forecast moved -3.4pp overnight (now -19.6%)"
       ]
     },
     {
@@ -229,7 +1382,7 @@
       "price": 67.87,
       "day_chg_pct": 0.059,
       "notes": [
-        "notably positive headlines (score +0.45)"
+        "notably positive headlines (score +0.42)"
       ]
     },
     {
@@ -242,12 +1395,21 @@
       ]
     },
     {
-      "ticker": "NEE",
-      "name": "NextEra Energy, Inc.",
-      "price": 87.44,
-      "day_chg_pct": 0.0,
+      "ticker": "PWR",
+      "name": "Quanta Services, Inc.",
+      "price": 654.85,
+      "day_chg_pct": -3.738,
       "notes": [
-        "notably positive headlines (score +0.36)"
+        "200d forecast moved +10.0pp overnight (now +4.4%)"
+      ]
+    },
+    {
+      "ticker": "CAT",
+      "name": "Caterpillar Inc.",
+      "price": 586.44,
+      "day_chg_pct": -1.622,
+      "notes": [
+        "50d forecast moved +3.4pp overnight (now +2.0%)"
       ]
     },
     {
@@ -260,30 +1422,75 @@
       ]
     },
     {
-      "ticker": "SALQF",
-      "name": "Atlas Salt Inc.",
-      "price": 0.9363,
-      "day_chg_pct": -2.466,
+      "ticker": "DUK",
+      "name": "Duke Energy Corporation",
+      "price": 132.17,
+      "day_chg_pct": 0.624,
       "notes": [
-        "notably positive headlines (score +0.44)"
+        "200d chance-of-gain moved -9pp overnight (now 39%)"
       ]
     },
     {
-      "ticker": "IONQ",
-      "name": "IonQ, Inc.",
-      "price": 30.99,
-      "day_chg_pct": -10.537,
+      "ticker": "EME",
+      "name": "EMCOR Group, Inc.",
+      "price": 669.82,
+      "day_chg_pct": -3.174,
       "notes": [
-        "notably positive headlines (score +0.45)"
+        "200d forecast moved +5.7pp overnight (now -6.9%)"
       ]
     },
     {
-      "ticker": "RGTI",
-      "name": "Rigetti Computing, Inc.",
-      "price": 10.675,
-      "day_chg_pct": -11.264,
+      "ticker": "GNRC",
+      "name": "Generac Holdings Inc.",
+      "price": 227.56,
+      "day_chg_pct": -3.071,
       "notes": [
-        "notably positive headlines (score +0.52)"
+        "200d forecast moved +3.0pp overnight (now -4.3%)"
+      ]
+    },
+    {
+      "ticker": "MTZ",
+      "name": "MasTec, Inc.",
+      "price": 181.06,
+      "day_chg_pct": -5.977,
+      "notes": [
+        "200d forecast moved +6.6pp overnight (now -16.6%)"
+      ]
+    },
+    {
+      "ticker": "QBTS",
+      "name": "D-Wave Quantum Inc.",
+      "price": 9.51,
+      "day_chg_pct": -10.62,
+      "notes": [
+        "200d forecast moved +6.3pp overnight (now -11.5%)"
+      ]
+    },
+    {
+      "ticker": "SOFI",
+      "name": "SoFi Technologies, Inc.",
+      "price": 12.94,
+      "day_chg_pct": -4.006,
+      "notes": [
+        "15d forecast moved -3.0pp overnight (now -0.3%)"
+      ]
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Robinhood Markets, Inc.",
+      "price": 69.06,
+      "day_chg_pct": -5.656,
+      "notes": [
+        "50d forecast moved +5.4pp overnight (now +4.5%)"
+      ]
+    },
+    {
+      "ticker": "PYPL",
+      "name": "PayPal Holdings, Inc.",
+      "price": 57.51,
+      "day_chg_pct": -0.656,
+      "notes": [
+        "200d forecast moved +3.2pp overnight (now +19.4%)"
       ]
     },
     {
@@ -305,21 +1512,12 @@
       ]
     },
     {
-      "ticker": "RIOT",
-      "name": "Riot Platforms, Inc.",
-      "price": 18.63,
-      "day_chg_pct": -8.721,
+      "ticker": "OSCR",
+      "name": "Oscar Health, Inc.",
+      "price": 25.69,
+      "day_chg_pct": 0.195,
       "notes": [
-        "notably negative headlines (score -0.41)"
-      ]
-    },
-    {
-      "ticker": "UNH",
-      "name": "UnitedHealth Group Incorporated",
-      "price": 362.16,
-      "day_chg_pct": -0.223,
-      "notes": [
-        "notably positive headlines (score +0.36)"
+        "50d forecast moved +5.1pp overnight (now +16.5%)"
       ]
     },
     {
@@ -332,12 +1530,39 @@
       ]
     },
     {
-      "ticker": "JNJ",
-      "name": "Johnson & Johnson",
-      "price": 268.29,
-      "day_chg_pct": 1.479,
+      "ticker": "BEAM",
+      "name": "Beam Therapeutics Inc.",
+      "price": 27.77,
+      "day_chg_pct": -2.596,
       "notes": [
-        "notably positive headlines (score +0.42)"
+        "200d forecast moved -5.5pp overnight (now -11.4%)"
+      ]
+    },
+    {
+      "ticker": "MRNA",
+      "name": "Moderna, Inc.",
+      "price": 253.34,
+      "day_chg_pct": 3.0,
+      "notes": [
+        "50d chance-of-gain moved +10pp overnight (now 49%)"
+      ]
+    },
+    {
+      "ticker": "RXRX",
+      "name": "Recursion Pharmaceuticals, Inc.",
+      "price": 3.21,
+      "day_chg_pct": -8.023,
+      "notes": [
+        "200d forecast moved +4.4pp overnight (now +20.5%)"
+      ]
+    },
+    {
+      "ticker": "ANET",
+      "name": "Arista Networks, Inc.",
+      "price": 196.05,
+      "day_chg_pct": -2.535,
+      "notes": [
+        "200d forecast moved -3.5pp overnight (now -9.1%)"
       ]
     },
     {
@@ -350,21 +1575,30 @@
       ]
     },
     {
-      "ticker": "WM",
-      "name": "Waste Management, Inc.",
-      "price": 244.42,
-      "day_chg_pct": 1.346,
-      "notes": [
-        "within 0.8% of its all-time high"
-      ]
-    },
-    {
       "ticker": "SYM",
       "name": "Symbotic Inc.",
       "price": 39.3,
       "day_chg_pct": -3.178,
       "notes": [
         "notably positive headlines (score +0.35)"
+      ]
+    },
+    {
+      "ticker": "ZETA",
+      "name": "Zeta Global Holdings Corp.",
+      "price": 35.54,
+      "day_chg_pct": -2.067,
+      "notes": [
+        "200d forecast moved -9.5pp overnight (now +22.5%)"
+      ]
+    },
+    {
+      "ticker": "NOK",
+      "name": "Nokia Oyj",
+      "price": 7.92,
+      "day_chg_pct": -3.883,
+      "notes": [
+        "200d forecast moved -8.5pp overnight (now +10.0%)"
       ]
     },
     {
@@ -377,12 +1611,39 @@
       ]
     },
     {
-      "ticker": "BRK-B",
-      "name": "Berkshire Hathaway Inc.",
-      "price": 581.95,
-      "day_chg_pct": 1.304,
+      "ticker": "CMC",
+      "name": "Commercial Metals Company",
+      "price": 61.81,
+      "day_chg_pct": 4.727,
       "notes": [
-        "within 1.9% of its all-time high"
+        "50d forecast moved +3.9pp overnight (now +2.9%)"
+      ]
+    },
+    {
+      "ticker": "TXNM",
+      "name": "TXNM Energy, Inc.",
+      "price": 59.3,
+      "day_chg_pct": 0.152,
+      "notes": [
+        "50d forecast moved +3.3pp overnight (now +7.7%)"
+      ]
+    },
+    {
+      "ticker": "FTAI",
+      "name": "FTAI Aviation Ltd.",
+      "price": 179.14,
+      "day_chg_pct": -2.905,
+      "notes": [
+        "50d forecast moved +3.3pp overnight (now +2.7%)"
+      ]
+    },
+    {
+      "ticker": "CLF",
+      "name": "Cleveland-Cliffs Inc.",
+      "price": 11.89,
+      "day_chg_pct": 3.843,
+      "notes": [
+        "200d forecast moved -9.6pp overnight (now +5.4%)"
       ]
     },
     {
@@ -395,15 +1656,6 @@
       ]
     },
     {
-      "ticker": "BTCI",
-      "name": "NEOS ETF Trust - NEOS Bitcoin High Income ETF",
-      "price": 19.22,
-      "day_chg_pct": -6.88,
-      "notes": [
-        "notably positive headlines (score +0.61)"
-      ]
-    },
-    {
       "ticker": "SCHD",
       "name": "Schwab U.S. Dividend Equity ETF",
       "price": 35.71,
@@ -413,12 +1665,48 @@
       ]
     },
     {
-      "ticker": "SDY",
-      "name": "State Street SPDR S&P Dividend ETF",
-      "price": 164.72,
-      "day_chg_pct": 0.274,
+      "ticker": "SPY",
+      "name": "State Street SPDR S&P 500 ETF Trust",
+      "price": 728.08,
+      "day_chg_pct": -1.502,
       "notes": [
-        "within 0.2% of its all-time high"
+        "200d forecast moved +5.5pp overnight (now -3.7%)"
+      ]
+    },
+    {
+      "ticker": "IVV",
+      "name": "iShares Core S&P 500 ETF",
+      "price": 731.42,
+      "day_chg_pct": -1.492,
+      "notes": [
+        "200d forecast moved +5.5pp overnight (now -3.7%)"
+      ]
+    },
+    {
+      "ticker": "SCHF",
+      "name": "Schwab International Equity ETF",
+      "price": 26.4,
+      "day_chg_pct": -0.677,
+      "notes": [
+        "5d chance-of-gain moved +8pp overnight (now 51%)"
+      ]
+    },
+    {
+      "ticker": "IVW",
+      "name": "iShares S&P 500 Growth ETF",
+      "price": 125.41,
+      "day_chg_pct": -2.67,
+      "notes": [
+        "50d forecast moved +3.1pp overnight (now +4.2%)"
+      ]
+    },
+    {
+      "ticker": "SPYG",
+      "name": "State Street SPDR Portfolio S&P 500 Growth ETF",
+      "price": 108.59,
+      "day_chg_pct": -2.671,
+      "notes": [
+        "50d forecast moved +3.0pp overnight (now +4.5%)"
       ]
     },
     {
@@ -440,15 +1728,6 @@
       ]
     },
     {
-      "ticker": "VONG",
-      "name": "Vanguard Russell 1000 Growth Index Fund ETF Shares",
-      "price": 113.28,
-      "day_chg_pct": -2.806,
-      "notes": [
-        "notably positive headlines (score +0.51)"
-      ]
-    },
-    {
       "ticker": "VOOG",
       "name": "Vanguard S&P 500 Growth Index Fund ETF Shares",
       "price": 75.39,
@@ -458,12 +1737,39 @@
       ]
     },
     {
+      "ticker": "ARKX",
+      "name": "ARK Space & Defense Innovation ETF",
+      "price": 27.75,
+      "day_chg_pct": -3.006,
+      "notes": [
+        "15d chance-of-gain moved -8pp overnight (now 44%)"
+      ]
+    },
+    {
+      "ticker": "BLOK",
+      "name": "Amplify Blockchain Technology ETF",
+      "price": 44.12,
+      "day_chg_pct": -4.502,
+      "notes": [
+        "200d forecast moved +3.3pp overnight (now -1.7%)"
+      ]
+    },
+    {
       "ticker": "FBT",
       "name": "First Trust NYSE Arca Biotechnology Index Fund",
       "price": 288.12,
       "day_chg_pct": 0.257,
       "notes": [
         "notably positive headlines (score +0.52)"
+      ]
+    },
+    {
+      "ticker": "IHI",
+      "name": "iShares U.S. Medical Devices ETF",
+      "price": 56.76,
+      "day_chg_pct": 1.52,
+      "notes": [
+        "50d forecast moved +3.2pp overnight (now +3.3%)"
       ]
     },
     {
@@ -478,12 +1784,12 @@
   ],
   "track_record": {
     "5": {
-      "n_resolved": 1148,
-      "direction_accuracy": 0.469,
-      "classifier_accuracy": 0.521,
-      "mean_abs_error_pp": 6.59,
-      "mean_predicted_pct": 0.04,
-      "mean_actual_pct": -2.55
+      "n_resolved": 1357,
+      "direction_accuracy": 0.459,
+      "classifier_accuracy": 0.51,
+      "mean_abs_error_pp": 6.62,
+      "mean_predicted_pct": -0.03,
+      "mean_actual_pct": -1.58
     },
     "10": {
       "n_resolved": 574,
@@ -502,17 +1808,71 @@
       "mean_actual_pct": -4.55
     },
     "30": {
-      "n_resolved": 210,
-      "direction_accuracy": 0.495,
-      "classifier_accuracy": 0.51,
-      "mean_abs_error_pp": 14.06,
-      "mean_predicted_pct": 0.53,
-      "mean_actual_pct": -7.16
+      "n_resolved": 283,
+      "direction_accuracy": 0.452,
+      "classifier_accuracy": 0.484,
+      "mean_abs_error_pp": 14.55,
+      "mean_predicted_pct": 1.61,
+      "mean_actual_pct": -7.0
     }
   },
   "track_record_pending": 1722,
   "recommendations": {
     "short_term": [
+      {
+        "ticker": "IRDM",
+        "name": "Iridium Communications Inc.",
+        "price": 45.72,
+        "horizons": [
+          5,
+          10
+        ],
+        "pred_return_pct": [
+          0.926,
+          3.03
+        ],
+        "prob_up": [
+          0.5333,
+          0.6166
+        ],
+        "avg_rank": 2.0
+      },
+      {
+        "ticker": "GTLB",
+        "name": "GitLab Inc.",
+        "price": 53.54,
+        "horizons": [
+          5,
+          10
+        ],
+        "pred_return_pct": [
+          1.436,
+          3.076
+        ],
+        "prob_up": [
+          0.484,
+          0.6075
+        ],
+        "avg_rank": 3.0
+      },
+      {
+        "ticker": "PD",
+        "name": "PagerDuty, Inc.",
+        "price": 15.54,
+        "horizons": [
+          5,
+          10
+        ],
+        "pred_return_pct": [
+          0.971,
+          3.899
+        ],
+        "prob_up": [
+          0.5124,
+          0.6036
+        ],
+        "avg_rank": 4.0
+      },
       {
         "ticker": "CRWD",
         "name": "CrowdStrike Holdings, Inc.",
@@ -522,32 +1882,14 @@
           10
         ],
         "pred_return_pct": [
-          -0.144,
-          3.757
+          1.424,
+          3.457
         ],
         "prob_up": [
-          0.4805,
-          0.6348
+          0.4908,
+          0.604
         ],
-        "avg_rank": 4.0
-      },
-      {
-        "ticker": "IRDM",
-        "name": "Iridium Communications Inc.",
-        "price": 45.72,
-        "horizons": [
-          5,
-          10
-        ],
-        "pred_return_pct": [
-          -0.003,
-          2.741
-        ],
-        "prob_up": [
-          0.4724,
-          0.5786
-        ],
-        "avg_rank": 4.5
+        "avg_rank": 5.0
       },
       {
         "ticker": "OSCR",
@@ -558,50 +1900,14 @@
           10
         ],
         "pred_return_pct": [
-          -0.492,
-          3.559
+          1.055,
+          2.37
         ],
         "prob_up": [
-          0.5122,
-          0.5865
+          0.5335,
+          0.5685
         ],
-        "avg_rank": 6.0
-      },
-      {
-        "ticker": "GTLB",
-        "name": "GitLab Inc.",
-        "price": 53.54,
-        "horizons": [
-          5,
-          10
-        ],
-        "pred_return_pct": [
-          -0.16,
-          4.154
-        ],
-        "prob_up": [
-          0.4501,
-          0.6337
-        ],
-        "avg_rank": 8.0
-      },
-      {
-        "ticker": "NTAP",
-        "name": "NetApp, Inc.",
-        "price": 172.42,
-        "horizons": [
-          5,
-          10
-        ],
-        "pred_return_pct": [
-          -0.355,
-          2.208
-        ],
-        "prob_up": [
-          0.4834,
-          0.5855
-        ],
-        "avg_rank": 11.0
+        "avg_rank": 5.5
       }
     ],
     "long_term": [
@@ -610,50 +1916,16 @@
         "name": "Iridium Communications Inc.",
         "price": 45.72,
         "horizon": 200,
-        "pred_return_pct": 28.259,
-        "prob_up": 0.4942,
-        "avg_rank": 5.166666666666667,
+        "pred_return_pct": 29.014,
+        "prob_up": 0.5808,
+        "avg_rank": 3.1666666666666665,
         "rank_by_horizon": {
-          "5": 3,
-          "10": 6,
-          "15": 4,
-          "30": 5,
-          "50": 5,
-          "200": 8
-        }
-      },
-      {
-        "ticker": "GTLB",
-        "name": "GitLab Inc.",
-        "price": 53.54,
-        "horizon": 200,
-        "pred_return_pct": 17.242,
-        "prob_up": 0.4575,
-        "avg_rank": 11.833333333333334,
-        "rank_by_horizon": {
-          "5": 15,
-          "10": 1,
-          "15": 2,
-          "30": 10,
-          "50": 11,
-          "200": 32
-        }
-      },
-      {
-        "ticker": "OSCR",
-        "name": "Oscar Health, Inc.",
-        "price": 25.69,
-        "horizon": 200,
-        "pred_return_pct": 18.24,
-        "prob_up": 0.589,
-        "avg_rank": 12.5,
-        "rank_by_horizon": {
-          "5": 5,
-          "10": 7,
-          "15": 24,
-          "30": 8,
-          "50": 12,
-          "200": 19
+          "5": 2,
+          "10": 2,
+          "15": 1,
+          "30": 2,
+          "50": 6,
+          "200": 6
         }
       },
       {
@@ -661,33 +1933,67 @@
         "name": "PagerDuty, Inc.",
         "price": 15.54,
         "horizon": 200,
-        "pred_return_pct": 49.322,
-        "prob_up": 0.6058,
-        "avg_rank": 12.5,
+        "pred_return_pct": 54.189,
+        "prob_up": 0.5983,
+        "avg_rank": 3.8333333333333335,
         "rank_by_horizon": {
-          "5": 59,
-          "10": 2,
-          "15": 7,
-          "30": 2,
-          "50": 1,
-          "200": 4
+          "5": 7,
+          "10": 1,
+          "15": 4,
+          "30": 4,
+          "50": 4,
+          "200": 3
         }
       },
       {
-        "ticker": "VDE",
-        "name": "Vanguard Energy Index Fund ETF Shares",
-        "price": 174.36,
+        "ticker": "GTLB",
+        "name": "GitLab Inc.",
+        "price": 53.54,
         "horizon": 200,
-        "pred_return_pct": 2.362,
-        "prob_up": 0.6118,
-        "avg_rank": 13.833333333333334,
+        "pred_return_pct": 14.572,
+        "prob_up": 0.4913,
+        "avg_rank": 10.0,
         "rank_by_horizon": {
-          "5": 22,
-          "10": 8,
+          "5": 3,
+          "10": 3,
           "15": 3,
+          "30": 8,
+          "50": 14,
+          "200": 29
+        }
+      },
+      {
+        "ticker": "OSCR",
+        "name": "Oscar Health, Inc.",
+        "price": 25.69,
+        "horizon": 200,
+        "pred_return_pct": 18.976,
+        "prob_up": 0.5602,
+        "avg_rank": 10.333333333333334,
+        "rank_by_horizon": {
+          "5": 5,
+          "10": 6,
+          "15": 15,
+          "30": 9,
+          "50": 13,
+          "200": 14
+        }
+      },
+      {
+        "ticker": "RBRK",
+        "name": "RBRK",
+        "price": 122.65,
+        "horizon": 200,
+        "pred_return_pct": 13.239,
+        "prob_up": 0.6759,
+        "avg_rank": 10.5,
+        "rank_by_horizon": {
+          "5": 11,
+          "10": 5,
+          "15": 14,
           "30": 7,
-          "50": 7,
-          "200": 36
+          "50": 11,
+          "200": 15
         }
       }
     ],
