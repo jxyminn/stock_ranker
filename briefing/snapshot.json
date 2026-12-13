@@ -4,12 +4,12 @@
     "price": 338.65,
     "day_chg_pct": -0.814,
     "sma_50": 345.8193182373047,
-    "sma_200": 308.55311767578127,
+    "sma_200": 308.55311622619627,
     "golden_cross": true,
     "all_time_high": 358.5400085449219,
     "days_until_earnings": 48.666666666666664,
-    "news_sentiment": -0.153,
-    "vol_20d": 0.012150702668081796,
+    "news_sentiment": 0.028759999999999997,
+    "vol_20d": 0.012150702668081806,
     "predictions": {
       "5": {
         "pred_return_pct": 0.426,
@@ -42,12 +42,12 @@
     "price": 439.91,
     "day_chg_pct": -0.383,
     "sma_50": 510.34440185546873,
-    "sma_200": 447.1248356628418,
+    "sma_200": 447.12483489990234,
     "golden_cross": true,
     "all_time_high": 554.7283935546875,
     "days_until_earnings": 47.666666666666664,
-    "news_sentiment": -0.26586,
-    "vol_20d": 0.0207098021330771,
+    "news_sentiment": 0.11256,
+    "vol_20d": 0.020709802133077087,
     "predictions": {
       "5": {
         "pred_return_pct": 0.788,
@@ -84,7 +84,7 @@
     "golden_cross": false,
     "all_time_high": 401.81121826171875,
     "days_until_earnings": 54.666666666666664,
-    "news_sentiment": 0.2049,
+    "news_sentiment": 0.06032,
     "vol_20d": 0.0297075803244339,
     "predictions": {
       "5": {
@@ -118,12 +118,12 @@
     "price": 264.8,
     "day_chg_pct": -1.319,
     "sma_50": 301.89099182128905,
-    "sma_200": 332.1602369689941,
+    "sma_200": 332.16023712158204,
     "golden_cross": false,
-    "all_time_high": 398.23004150390625,
+    "all_time_high": 398.2300720214844,
     "days_until_earnings": 54.666666666666664,
-    "news_sentiment": 0.2049,
-    "vol_20d": 0.028219737134115613,
+    "news_sentiment": 0.06032,
+    "vol_20d": 0.028219737134115623,
     "predictions": {
       "5": {
         "pred_return_pct": 0.062,
@@ -160,7 +160,7 @@
     "golden_cross": true,
     "all_time_high": 284.0199890136719,
     "days_until_earnings": 55.666666666666664,
-    "news_sentiment": 0.1524,
+    "news_sentiment": 0.20756000000000002,
     "vol_20d": 0.024968961905157096,
     "predictions": {
       "5": {
@@ -194,12 +194,12 @@
     "price": 687.34,
     "day_chg_pct": 5.852,
     "sma_50": 654.50080078125,
-    "sma_200": 626.8519677734375,
+    "sma_200": 626.8519668579102,
     "golden_cross": true,
     "all_time_high": 786.7982788085938,
     "days_until_earnings": 47.666666666666664,
-    "news_sentiment": 0.43987999999999994,
-    "vol_20d": 0.031690766762823,
+    "news_sentiment": -0.10335999999999998,
+    "vol_20d": 0.031690766762823015,
     "predictions": {
       "5": {
         "pred_return_pct": 0.768,
@@ -232,11 +232,11 @@
     "price": 127.53,
     "day_chg_pct": 1.561,
     "sma_50": 184.5767660522461,
-    "sma_200": 199.6950764465332,
+    "sma_200": 199.69507659912108,
     "golden_cross": false,
     "all_time_high": 238.85824584960938,
     "days_until_earnings": 75.66666666666667,
-    "news_sentiment": -0.10944000000000001,
+    "news_sentiment": -0.09732000000000002,
     "vol_20d": 0.08611192912837501,
     "predictions": {
       "5": {
@@ -274,7 +274,7 @@
     "golden_cross": true,
     "all_time_high": 489.8800048828125,
     "days_until_earnings": 47.666666666666664,
-    "news_sentiment": -0.2166,
+    "news_sentiment": -0.01766000000000003,
     "vol_20d": 0.04508020016070996,
     "predictions": {
       "5": {
@@ -308,12 +308,12 @@
     "price": 350.8,
     "day_chg_pct": 8.721,
     "sma_50": 334.60019836425784,
-    "sma_200": 366.2875537109375,
+    "sma_200": 366.28755508422853,
     "golden_cross": false,
-    "all_time_high": 479.9350891113281,
+    "all_time_high": 479.93511962890625,
     "days_until_earnings": 82.66666666666667,
-    "news_sentiment": 0.3195,
-    "vol_20d": 0.04829221686669571,
+    "news_sentiment": -0.23788,
+    "vol_20d": 0.04829221686669572,
     "predictions": {
       "5": {
         "pred_return_pct": -0.037,
@@ -346,12 +346,12 @@
     "price": 97.18,
     "day_chg_pct": 0.434,
     "sma_50": 121.29256317138672,
-    "sma_200": 148.896118850708,
+    "sma_200": 148.89611892700196,
     "golden_cross": false,
-    "all_time_high": 323.4337158203125,
+    "all_time_high": 323.4337463378906,
     "days_until_earnings": 3.6666666666666665,
-    "news_sentiment": -0.06446000000000003,
-    "vol_20d": 0.04710141837672192,
+    "news_sentiment": 0.12852000000000002,
+    "vol_20d": 0.047101418376721896,
     "predictions": {
       "5": {
         "pred_return_pct": 0.984,
@@ -384,12 +384,12 @@
     "price": 275.3,
     "day_chg_pct": -1.106,
     "sma_50": 244.54116088867187,
-    "sma_200": 242.05091621398927,
+    "sma_200": 242.05091659545897,
     "golden_cross": true,
-    "all_time_high": 324.6404113769531,
+    "all_time_high": 324.64044189453125,
     "days_until_earnings": 47.666666666666664,
-    "news_sentiment": 0.12772,
-    "vol_20d": 0.03180673535405263,
+    "news_sentiment": -0.010159999999999999,
+    "vol_20d": 0.031806735354052616,
     "predictions": {
       "5": {
         "pred_return_pct": -0.555,
@@ -426,7 +426,7 @@
     "golden_cross": false,
     "all_time_high": 133.91299438476562,
     "days_until_earnings": 39.666666666666664,
-    "news_sentiment": 0.18123999999999998,
+    "news_sentiment": 0.12116,
     "vol_20d": 0.018564310376671757,
     "predictions": {
       "5": {
@@ -464,7 +464,7 @@
     "golden_cross": false,
     "all_time_high": 298.44537353515625,
     "days_until_earnings": 68.33333333333333,
-    "news_sentiment": 0.037840000000000006,
+    "news_sentiment": -0.1086,
     "vol_20d": 0.026133204529958005,
     "predictions": {
       "5": {
@@ -500,10 +500,10 @@
     "sma_50": 117.3734001159668,
     "sma_200": 105.36037868499756,
     "golden_cross": true,
-    "all_time_high": 195.76449584960938,
+    "all_time_high": 195.76451110839844,
     "days_until_earnings": 52.333333333333336,
-    "news_sentiment": 0.018999999999999982,
-    "vol_20d": 0.016426989446885427,
+    "news_sentiment": 0.06899999999999998,
+    "vol_20d": 0.016426989446885407,
     "predictions": {
       "5": {
         "pred_return_pct": -0.063,
@@ -540,7 +540,7 @@
     "golden_cross": true,
     "all_time_high": 649.4199829101562,
     "days_until_earnings": 53.666666666666664,
-    "news_sentiment": 0.27071999999999996,
+    "news_sentiment": -0.12183999999999999,
     "vol_20d": 0.06386310427214892,
     "predictions": {
       "5": {
@@ -612,12 +612,12 @@
     "price": 330.97,
     "day_chg_pct": 2.069,
     "sma_50": 395.9026770019531,
-    "sma_200": 400.1111592102051,
+    "sma_200": 400.1111584472656,
     "golden_cross": false,
     "all_time_high": 484.2917785644531,
     "days_until_earnings": 34.333333333333336,
-    "news_sentiment": -0.11588000000000001,
-    "vol_20d": 0.04993347276726731,
+    "news_sentiment": -0.037840000000000006,
+    "vol_20d": 0.049933472767267305,
     "predictions": {
       "5": {
         "pred_return_pct": 0.108,
@@ -650,12 +650,12 @@
     "price": 155.65,
     "day_chg_pct": 2.428,
     "sma_50": 169.60353515625,
-    "sma_200": 170.39440746307372,
+    "sma_200": 170.3944071960449,
     "golden_cross": false,
-    "all_time_high": 247.368896484375,
+    "all_time_high": 247.36888122558594,
     "days_until_earnings": 54.666666666666664,
-    "news_sentiment": -0.09769999999999998,
-    "vol_20d": 0.04239473131827526,
+    "news_sentiment": -0.009619999999999984,
+    "vol_20d": 0.042394731318275265,
     "predictions": {
       "5": {
         "pred_return_pct": -0.198,
@@ -688,12 +688,12 @@
     "price": 756.75,
     "day_chg_pct": 6.619,
     "sma_50": 818.9667468261719,
-    "sma_200": 792.5168336486817,
+    "sma_200": 792.5168302917481,
     "golden_cross": true,
     "all_time_high": 1213.1824951171875,
     "days_until_earnings": 6.666666666666667,
-    "news_sentiment": 0.14308,
-    "vol_20d": 0.07929217490912309,
+    "news_sentiment": -0.14272,
+    "vol_20d": 0.07929217490912305,
     "predictions": {
       "5": {
         "pred_return_pct": 3.418,
@@ -764,12 +764,12 @@
     "price": 1313.11,
     "day_chg_pct": 5.301,
     "sma_50": 1515.1453515625,
-    "sma_200": 1589.247998046875,
+    "sma_200": 1589.2479943847657,
     "golden_cross": false,
     "all_time_high": 1984.2525634765625,
     "days_until_earnings": 47.333333333333336,
-    "news_sentiment": -0.26844,
-    "vol_20d": 0.03829198279820575,
+    "news_sentiment": -0.0713,
+    "vol_20d": 0.03829198279820573,
     "predictions": {
       "5": {
         "pred_return_pct": 0.514,
@@ -802,11 +802,11 @@
     "price": 148.86,
     "day_chg_pct": 2.542,
     "sma_50": 191.28372741699218,
-    "sma_200": 193.22891536712646,
+    "sma_200": 193.22891578674316,
     "golden_cross": false,
     "all_time_high": 316.2828369140625,
     "days_until_earnings": 83.66666666666667,
-    "news_sentiment": 0.017600000000000005,
+    "news_sentiment": 0.033440000000000004,
     "vol_20d": 0.06868570659076866,
     "predictions": {
       "5": {
@@ -878,12 +878,12 @@
     "price": 1361.21,
     "day_chg_pct": 5.564,
     "sma_50": 1302.38740234375,
-    "sma_200": 1338.1026177978515,
+    "sma_200": 1338.102615966797,
     "golden_cross": false,
     "all_time_high": 1684.8267822265625,
     "days_until_earnings": 55.666666666666664,
-    "news_sentiment": -0.00938,
-    "vol_20d": 0.06920663071915752,
+    "news_sentiment": 0.15059999999999998,
+    "vol_20d": 0.06920663071915753,
     "predictions": {
       "5": {
         "pred_return_pct": -0.469,
@@ -954,12 +954,12 @@
     "price": 30.55,
     "day_chg_pct": 1.901,
     "sma_50": 38.617712326049805,
-    "sma_200": 54.81443506240845,
+    "sma_200": 54.81443508148193,
     "golden_cross": false,
     "all_time_high": 93.12969970703125,
     "days_until_earnings": 59.666666666666664,
     "news_sentiment": 0.06604,
-    "vol_20d": 0.0633430834777657,
+    "vol_20d": 0.06334308347776574,
     "predictions": {
       "5": {
         "pred_return_pct": -0.112,
@@ -992,12 +992,12 @@
     "price": 509.54,
     "day_chg_pct": 0.985,
     "sma_50": 606.9248010253906,
-    "sma_200": 710.3580993652344,
+    "sma_200": 710.358098602295,
     "golden_cross": false,
     "all_time_high": 1092.384765625,
     "days_until_earnings": 46.666666666666664,
-    "news_sentiment": -0.03062,
-    "vol_20d": 0.06498058331733073,
+    "news_sentiment": -0.09278,
+    "vol_20d": 0.0649805833173307,
     "predictions": {
       "5": {
         "pred_return_pct": 0.915,
@@ -1030,12 +1030,12 @@
     "price": 303.89,
     "day_chg_pct": 2.41,
     "sma_50": 333.8227789306641,
-    "sma_200": 423.63566879272463,
+    "sma_200": 423.63566886901856,
     "golden_cross": false,
     "all_time_high": 745.5946655273438,
     "days_until_earnings": 48.666666666666664,
-    "news_sentiment": -0.14464000000000002,
-    "vol_20d": 0.06391576305664608,
+    "news_sentiment": -0.04752000000000001,
+    "vol_20d": 0.06391576305664604,
     "predictions": {
       "5": {
         "pred_return_pct": 0.193,
@@ -1072,7 +1072,7 @@
     "golden_cross": false,
     "all_time_high": 291.875,
     "days_until_earnings": 61.666666666666664,
-    "news_sentiment": -0.08094,
+    "news_sentiment": -0.17822,
     "vol_20d": 0.0830662894935013,
     "predictions": {
       "5": {
@@ -1110,7 +1110,7 @@
     "golden_cross": false,
     "all_time_high": 426.8900146484375,
     "days_until_earnings": 54.666666666666664,
-    "news_sentiment": 0.21424000000000004,
+    "news_sentiment": 0.14774,
     "vol_20d": 0.07680726005982892,
     "predictions": {
       "5": {
@@ -1224,7 +1224,7 @@
     "golden_cross": false,
     "all_time_high": 302.5199890136719,
     "days_until_earnings": 82.66666666666667,
-    "news_sentiment": -0.09416000000000001,
+    "news_sentiment": -0.00464,
     "vol_20d": 0.08335862100135123,
     "predictions": {
       "5": {
@@ -1452,7 +1452,7 @@
     "golden_cross": null,
     "all_time_high": 198.6300048828125,
     "days_until_earnings": 47.666666666666664,
-    "news_sentiment": -0.12818000000000002,
+    "news_sentiment": -0.2203,
     "vol_20d": 0.0754287816567499,
     "predictions": {
       "5": {
@@ -1490,7 +1490,7 @@
     "golden_cross": false,
     "all_time_high": 721.1411743164062,
     "days_until_earnings": 62.666666666666664,
-    "news_sentiment": -0.10928,
+    "news_sentiment": -0.17962,
     "vol_20d": 0.058803372592554075,
     "predictions": {
       "5": {
@@ -1526,7 +1526,7 @@
     "sma_50": 1.1455999970436097,
     "sma_200": 1.452649998664856,
     "golden_cross": false,
-    "all_time_high": 9.33724308013916,
+    "all_time_high": 9.337244033813477,
     "days_until_earnings": 109.33333333333333,
     "news_sentiment": 0.09074000000000002,
     "vol_20d": 0.04018146031526598,
@@ -1714,12 +1714,12 @@
     "price": 101.88,
     "day_chg_pct": 0.831,
     "sma_50": 122.93940078735352,
-    "sma_200": 153.82936290740966,
+    "sma_200": 153.82936321258546,
     "golden_cross": false,
-    "all_time_high": 254.6114501953125,
+    "all_time_high": 254.61146545410156,
     "days_until_earnings": 46.333333333333336,
-    "news_sentiment": 0.0,
-    "vol_20d": 0.059814347938680956,
+    "news_sentiment": 0.08038,
+    "vol_20d": 0.05981434793868096,
     "predictions": {
       "5": {
         "pred_return_pct": 0.075,
@@ -1942,7 +1942,7 @@
     "price": 225.77,
     "day_chg_pct": 6.777,
     "sma_50": 285.95170440673826,
-    "sma_200": 342.79003898620607,
+    "sma_200": 342.79003929138185,
     "golden_cross": false,
     "all_time_high": 483.34716796875,
     "days_until_earnings": 47.666666666666664,
@@ -1982,7 +1982,7 @@
     "sma_50": 31.454000129699708,
     "sma_200": 39.810597591400146,
     "golden_cross": false,
-    "all_time_high": 128.51609802246094,
+    "all_time_high": 128.51611328125,
     "days_until_earnings": 83.20833333333333,
     "news_sentiment": -0.1187,
     "vol_20d": 0.05353073057557597,
@@ -2094,12 +2094,12 @@
     "price": 198.93,
     "day_chg_pct": 3.739,
     "sma_50": 215.38625793457032,
-    "sma_200": 272.4702660369873,
+    "sma_200": 272.4702686309814,
     "golden_cross": false,
     "all_time_high": 443.8059997558594,
     "days_until_earnings": 67.66666666666667,
     "news_sentiment": 0.32312,
-    "vol_20d": 0.05316659738974488,
+    "vol_20d": 0.05316659738974489,
     "predictions": {
       "5": {
         "pred_return_pct": 0.446,
@@ -2134,7 +2134,7 @@
     "sma_50": 10.047399969100953,
     "sma_200": 14.330499982833862,
     "golden_cross": false,
-    "all_time_high": 53.959190368652344,
+    "all_time_high": 53.95918655395508,
     "days_until_earnings": 103.25,
     "news_sentiment": 0.18956,
     "vol_20d": 0.05581398651316381,
@@ -2170,11 +2170,11 @@
     "price": 172.29,
     "day_chg_pct": 1.074,
     "sma_50": 205.9369775390625,
-    "sma_200": 267.7247198486328,
+    "sma_200": 267.72471885681153,
     "golden_cross": false,
     "all_time_high": 375.85772705078125,
     "days_until_earnings": 61.333333333333336,
-    "news_sentiment": 0.16948000000000002,
+    "news_sentiment": 0.09312000000000001,
     "vol_20d": 0.05939660341058898,
     "predictions": {
       "5": {
@@ -2212,7 +2212,7 @@
     "golden_cross": false,
     "all_time_high": 286.69000244140625,
     "days_until_earnings": 62.333333333333336,
-    "news_sentiment": -0.14347999999999997,
+    "news_sentiment": -0.08906,
     "vol_20d": 0.0941062413101497,
     "predictions": {
       "5": {
@@ -2288,7 +2288,7 @@
     "golden_cross": false,
     "all_time_high": 183.5800018310547,
     "days_until_earnings": 76.66666666666667,
-    "news_sentiment": -0.19041999999999998,
+    "news_sentiment": 0.20154,
     "vol_20d": 0.08373794014984481,
     "predictions": {
       "5": {
@@ -2326,7 +2326,7 @@
     "golden_cross": false,
     "all_time_high": 49.650001525878906,
     "days_until_earnings": 26.666666666666668,
-    "news_sentiment": -0.2225,
+    "news_sentiment": 0.06504,
     "vol_20d": 0.08879681322129335,
     "predictions": {
       "5": {
@@ -2402,7 +2402,7 @@
     "golden_cross": false,
     "all_time_high": 29.18000030517578,
     "days_until_earnings": 74.33333333333333,
-    "news_sentiment": -0.16612,
+    "news_sentiment": -0.02148,
     "vol_20d": 0.08095753037863364,
     "predictions": {
       "5": {
@@ -2440,7 +2440,7 @@
     "golden_cross": false,
     "all_time_high": 118.80699920654297,
     "days_until_earnings": 53.666666666666664,
-    "news_sentiment": 0.29016000000000003,
+    "news_sentiment": 0.15514,
     "vol_20d": 0.05701384334778311,
     "predictions": {
       "5": {
@@ -2478,7 +2478,7 @@
     "golden_cross": true,
     "all_time_high": 384.010009765625,
     "days_until_earnings": 60.666666666666664,
-    "news_sentiment": 0.22363999999999998,
+    "news_sentiment": 0.41762000000000005,
     "vol_20d": 0.06123558545031815,
     "predictions": {
       "5": {
@@ -2512,12 +2512,12 @@
     "price": 320.37,
     "day_chg_pct": 0.138,
     "sma_50": 366.5142822265625,
-    "sma_200": 391.9571855163574,
+    "sma_200": 391.95718612670896,
     "golden_cross": false,
     "all_time_high": 458.55181884765625,
     "days_until_earnings": 53.333333333333336,
-    "news_sentiment": 0.41114000000000006,
-    "vol_20d": 0.036970809729800276,
+    "news_sentiment": 0.29944,
+    "vol_20d": 0.03697080972980026,
     "predictions": {
       "5": {
         "pred_return_pct": -0.046,
@@ -2550,12 +2550,12 @@
     "price": 110.49,
     "day_chg_pct": 1.246,
     "sma_50": 127.20075469970703,
-    "sma_200": 144.1812261581421,
+    "sma_200": 144.18122592926025,
     "golden_cross": false,
     "all_time_high": 183.7933807373047,
     "days_until_earnings": 56.333333333333336,
-    "news_sentiment": 0.11717999999999999,
-    "vol_20d": 0.04214371946838692,
+    "news_sentiment": 0.19756,
+    "vol_20d": 0.042143719468386936,
     "predictions": {
       "5": {
         "pred_return_pct": -0.258,
@@ -2778,12 +2778,12 @@
     "price": 85.62,
     "day_chg_pct": 3.543,
     "sma_50": 77.03812377929688,
-    "sma_200": 94.54981021881103,
+    "sma_200": 94.5498099899292,
     "golden_cross": false,
     "all_time_high": 147.75967407226562,
     "days_until_earnings": 80.66666666666667,
     "news_sentiment": 0.49800000000000005,
-    "vol_20d": 0.04276846439977791,
+    "vol_20d": 0.04276846439977797,
     "predictions": {
       "5": {
         "pred_return_pct": -0.276,
@@ -2816,12 +2816,12 @@
     "price": 300.8,
     "day_chg_pct": -8.846,
     "sma_50": 409.7545068359375,
-    "sma_200": 362.4478507232666,
+    "sma_200": 362.4478515625,
     "golden_cross": true,
     "all_time_high": 587.5860595703125,
     "days_until_earnings": 76.66666666666667,
-    "news_sentiment": 0.16872,
-    "vol_20d": 0.07715133174761896,
+    "news_sentiment": 0.0006199999999999984,
+    "vol_20d": 0.07715133174761891,
     "predictions": {
       "5": {
         "pred_return_pct": 1.661,
@@ -3006,12 +3006,12 @@
     "price": 164.55,
     "day_chg_pct": -2.875,
     "sma_50": 214.59099975585937,
-    "sma_200": 197.06092765808106,
+    "sma_200": 197.06092796325683,
     "golden_cross": true,
-    "all_time_high": 362.58135986328125,
+    "all_time_high": 362.5813293457031,
     "days_until_earnings": 75.66666666666667,
-    "news_sentiment": -0.014179999999999993,
-    "vol_20d": 0.030891777926050898,
+    "news_sentiment": -0.27958,
+    "vol_20d": 0.030891777926050905,
     "predictions": {
       "5": {
         "pred_return_pct": 0.35,
@@ -3048,7 +3048,7 @@
     "golden_cross": true,
     "all_time_high": 234.0780029296875,
     "days_until_earnings": 47.666666666666664,
-    "news_sentiment": 0.27346000000000004,
+    "news_sentiment": 0.0754,
     "vol_20d": 0.02775102428919656,
     "predictions": {
       "5": {
@@ -3086,7 +3086,7 @@
     "golden_cross": true,
     "all_time_high": 401.8900146484375,
     "days_until_earnings": 75.66666666666667,
-    "news_sentiment": 0.12338,
+    "news_sentiment": 0.40892,
     "vol_20d": 0.03919393052847135,
     "predictions": {
       "5": {
@@ -3162,7 +3162,7 @@
     "golden_cross": true,
     "all_time_high": 293.260009765625,
     "days_until_earnings": 62.333333333333336,
-    "news_sentiment": 0.12576,
+    "news_sentiment": 0.27876,
     "vol_20d": 0.04822045464875052,
     "predictions": {
       "5": {
@@ -3238,7 +3238,7 @@
     "golden_cross": true,
     "all_time_high": 78.76000213623047,
     "days_until_earnings": 59.333333333333336,
-    "news_sentiment": 0.17972,
+    "news_sentiment": 0.33272,
     "vol_20d": 0.028987774762088993,
     "predictions": {
       "5": {
@@ -3618,7 +3618,7 @@
     "golden_cross": true,
     "all_time_high": 471.1099853515625,
     "days_until_earnings": 67.66666666666667,
-    "news_sentiment": 0.10802,
+    "news_sentiment": 0.16354000000000002,
     "vol_20d": 0.05069007566675356,
     "predictions": {
       "5": {
@@ -3656,7 +3656,7 @@
     "golden_cross": true,
     "all_time_high": 278.8599853515625,
     "days_until_earnings": 81.33333333333333,
-    "news_sentiment": 0.28728,
+    "news_sentiment": 0.1758,
     "vol_20d": 0.05620410853391589,
     "predictions": {
       "5": {
@@ -3694,7 +3694,7 @@
     "golden_cross": true,
     "all_time_high": 194.75,
     "days_until_earnings": 55.666666666666664,
-    "news_sentiment": 0.29008,
+    "news_sentiment": 0.1729,
     "vol_20d": 0.0478889587840114,
     "predictions": {
       "5": {
@@ -3922,8 +3922,8 @@
     "golden_cross": true,
     "all_time_high": 319.9569396972656,
     "days_until_earnings": 47.333333333333336,
-    "news_sentiment": 0.054920000000000004,
-    "vol_20d": 0.012860894111976476,
+    "news_sentiment": 0.1343,
+    "vol_20d": 0.012860894111976523,
     "predictions": {
       "5": {
         "pred_return_pct": 0.025,
@@ -3956,12 +3956,12 @@
     "price": 277.49,
     "day_chg_pct": -0.652,
     "sma_50": 311.4087579345703,
-    "sma_200": 336.60897201538086,
+    "sma_200": 336.60897018432615,
     "golden_cross": false,
     "all_time_high": 794.7136840820312,
     "days_until_earnings": 76.66666666666667,
     "news_sentiment": 0.0969,
-    "vol_20d": 0.03561909018808131,
+    "vol_20d": 0.03561909018808129,
     "predictions": {
       "5": {
         "pred_return_pct": 0.048,
@@ -4036,7 +4036,7 @@
     "golden_cross": true,
     "all_time_high": 179.22000122070312,
     "days_until_earnings": 61.333333333333336,
-    "news_sentiment": 0.3685,
+    "news_sentiment": 0.09908,
     "vol_20d": 0.044598734099340086,
     "predictions": {
       "5": {
@@ -4074,7 +4074,7 @@
     "golden_cross": false,
     "all_time_high": 688.3699951171875,
     "days_until_earnings": 90.66666666666667,
-    "news_sentiment": 0.12525999999999998,
+    "news_sentiment": 0.3933,
     "vol_20d": 0.02605388084789376,
     "predictions": {
       "5": {
@@ -4112,7 +4112,7 @@
     "golden_cross": false,
     "all_time_high": 733.5999755859375,
     "days_until_earnings": 61.666666666666664,
-    "news_sentiment": 0.51654,
+    "news_sentiment": 0.5031000000000001,
     "vol_20d": 0.04528961211715562,
     "predictions": {
       "5": {
@@ -4226,7 +4226,7 @@
     "golden_cross": true,
     "all_time_high": 201.1199951171875,
     "days_until_earnings": 61.333333333333336,
-    "news_sentiment": 0.1267,
+    "news_sentiment": 0.20823999999999998,
     "vol_20d": 0.034646286367663086,
     "predictions": {
       "5": {
@@ -4260,11 +4260,11 @@
     "price": 164.13,
     "day_chg_pct": -4.99,
     "sma_50": 194.21884704589843,
-    "sma_200": 160.29164234161377,
+    "sma_200": 160.29164253234865,
     "golden_cross": true,
     "all_time_high": 239.17999267578125,
     "days_until_earnings": 83.66666666666667,
-    "news_sentiment": 0.18082000000000004,
+    "news_sentiment": 0.28897999999999996,
     "vol_20d": 0.043717937671427544,
     "predictions": {
       "5": {
@@ -4340,7 +4340,7 @@
     "golden_cross": true,
     "all_time_high": 209.0500030517578,
     "days_until_earnings": 52.666666666666664,
-    "news_sentiment": -0.07826,
+    "news_sentiment": 0.23878,
     "vol_20d": 0.04177451655193213,
     "predictions": {
       "5": {
@@ -4378,7 +4378,7 @@
     "golden_cross": false,
     "all_time_high": 24.229999542236328,
     "days_until_earnings": 76.66666666666667,
-    "news_sentiment": 0.21752000000000002,
+    "news_sentiment": 0.12944,
     "vol_20d": 0.05810253443583512,
     "predictions": {
       "5": {
@@ -4416,7 +4416,7 @@
     "golden_cross": false,
     "all_time_high": 150.22999572753906,
     "days_until_earnings": 76.66666666666667,
-    "news_sentiment": -0.12569999999999998,
+    "news_sentiment": -0.03548,
     "vol_20d": 0.05740120441974298,
     "predictions": {
       "5": {
@@ -4454,7 +4454,7 @@
     "golden_cross": false,
     "all_time_high": 133.08999633789062,
     "days_until_earnings": 80.66666666666667,
-    "news_sentiment": -0.2028,
+    "news_sentiment": -0.25583999999999996,
     "vol_20d": 0.06393295700843449,
     "predictions": {
       "5": {
@@ -4492,7 +4492,7 @@
     "golden_cross": false,
     "all_time_high": 81.98999786376953,
     "days_until_earnings": 104.33333333333333,
-    "news_sentiment": 0.16444,
+    "news_sentiment": 0.19004000000000001,
     "vol_20d": 0.06488365688293492,
     "predictions": {
       "5": {
@@ -4568,7 +4568,7 @@
     "golden_cross": false,
     "all_time_high": 34.060001373291016,
     "days_until_earnings": 94.66666666666667,
-    "news_sentiment": 0.16162,
+    "news_sentiment": 0.3206,
     "vol_20d": 0.08572783177310829,
     "predictions": {
       "5": {
@@ -4606,7 +4606,7 @@
     "golden_cross": false,
     "all_time_high": 409.8299865722656,
     "days_until_earnings": 81.66666666666667,
-    "news_sentiment": 0.27384,
+    "news_sentiment": 0.10666,
     "vol_20d": 0.0889635060157558,
     "predictions": {
       "5": {
@@ -4716,12 +4716,12 @@
     "price": 206.04,
     "day_chg_pct": 0.645,
     "sma_50": 194.84237243652345,
-    "sma_200": 194.00707817077637,
+    "sma_200": 194.0070774078369,
     "golden_cross": true,
     "all_time_high": 224.63905334472656,
     "days_until_earnings": 46.333333333333336,
     "news_sentiment": 0.16565999999999997,
-    "vol_20d": 0.0118879502754515,
+    "vol_20d": 0.011887950275451493,
     "predictions": {
       "5": {
         "pred_return_pct": -0.08,
@@ -4754,12 +4754,12 @@
     "price": 372.24,
     "day_chg_pct": -1.284,
     "sma_50": 355.0441827392578,
-    "sma_200": 353.9804214477539,
+    "sma_200": 353.9804220581055,
     "golden_cross": true,
     "all_time_high": 394.06158447265625,
     "days_until_earnings": 47.333333333333336,
     "news_sentiment": 0.17506,
-    "vol_20d": 0.012412783547669719,
+    "vol_20d": 0.012412783547669696,
     "predictions": {
       "5": {
         "pred_return_pct": -0.199,
@@ -4792,12 +4792,12 @@
     "price": 610.34,
     "day_chg_pct": -1.295,
     "sma_50": 579.2793218994141,
-    "sma_200": 558.6491947937012,
+    "sma_200": 558.6491925048828,
     "golden_cross": true,
     "all_time_high": 664.2269897460938,
     "days_until_earnings": 46.333333333333336,
-    "news_sentiment": 0.13308,
-    "vol_20d": 0.014576318385085388,
+    "news_sentiment": 0.11254,
+    "vol_20d": 0.014576318385085382,
     "predictions": {
       "5": {
         "pred_return_pct": -0.396,
@@ -4830,12 +4830,12 @@
     "price": 568.49,
     "day_chg_pct": -0.955,
     "sma_50": 536.0922662353515,
-    "sma_200": 565.8862921142578,
+    "sma_200": 565.8862959289551,
     "golden_cross": false,
     "all_time_high": 757.8441162109375,
     "days_until_earnings": 46.333333333333336,
     "news_sentiment": 0.22084,
-    "vol_20d": 0.013756048166780117,
+    "vol_20d": 0.0137560481667801,
     "predictions": {
       "5": {
         "pred_return_pct": -0.52,
@@ -4873,7 +4873,7 @@
     "all_time_high": 237.1821746826172,
     "days_until_earnings": 73.66666666666667,
     "news_sentiment": 0.15674,
-    "vol_20d": 0.03503243277656376,
+    "vol_20d": 0.035032432776563774,
     "predictions": {
       "5": {
         "pred_return_pct": -0.076,
@@ -4948,7 +4948,7 @@
     "golden_cross": null,
     "all_time_high": 211.38999938964844,
     "days_until_earnings": 60.666666666666664,
-    "news_sentiment": -0.38831999999999994,
+    "news_sentiment": -0.21514000000000003,
     "vol_20d": 0.036724829325202976,
     "predictions": {
       "5": {
@@ -5058,12 +5058,12 @@
     "price": 45.68,
     "day_chg_pct": -0.544,
     "sma_50": 45.29420013427735,
-    "sma_200": 43.06374855995178,
+    "sma_200": 43.06374845504761,
     "golden_cross": true,
     "all_time_high": 62.92334747314453,
     "days_until_earnings": 62.333333333333336,
     "news_sentiment": 0.11920000000000001,
-    "vol_20d": 0.01715061820581002,
+    "vol_20d": 0.01715061820580994,
     "predictions": {
       "5": {
         "pred_return_pct": 2.584,
@@ -5248,12 +5248,12 @@
     "price": 225.93,
     "day_chg_pct": -3.101,
     "sma_50": 261.29523529052733,
-    "sma_200": 274.20513359069827,
+    "sma_200": 274.2051323699951,
     "golden_cross": false,
     "all_time_high": 401.09228515625,
     "days_until_earnings": 75.33333333333333,
     "news_sentiment": -0.017600000000000005,
-    "vol_20d": 0.03356061972331743,
+    "vol_20d": 0.03356061972331744,
     "predictions": {
       "5": {
         "pred_return_pct": 0.312,
@@ -5286,12 +5286,12 @@
     "price": 125.45,
     "day_chg_pct": -4.688,
     "sma_50": 137.481199798584,
-    "sma_200": 148.30143779754638,
+    "sma_200": 148.30143810272216,
     "golden_cross": false,
-    "all_time_high": 216.66139221191406,
+    "all_time_high": 216.661376953125,
     "days_until_earnings": 76.33333333333333,
-    "news_sentiment": 0.17624,
-    "vol_20d": 0.034686586315394986,
+    "news_sentiment": 0.14314,
+    "vol_20d": 0.034686586315395014,
     "predictions": {
       "5": {
         "pred_return_pct": -0.357,
@@ -5442,7 +5442,7 @@
     "golden_cross": false,
     "all_time_high": 345.8500061035156,
     "days_until_earnings": 55.666666666666664,
-    "news_sentiment": 0.15294000000000002,
+    "news_sentiment": -0.02054,
     "vol_20d": 0.09142273776708872,
     "predictions": {
       "5": {
@@ -5480,8 +5480,8 @@
     "golden_cross": false,
     "all_time_high": 1174.1729736328125,
     "days_until_earnings": 47.333333333333336,
-    "news_sentiment": 0.0743,
-    "vol_20d": 0.04433063374742294,
+    "news_sentiment": 0.05478000000000001,
+    "vol_20d": 0.044330633747422965,
     "predictions": {
       "5": {
         "pred_return_pct": 0.136,
@@ -5518,8 +5518,8 @@
     "golden_cross": true,
     "all_time_high": 78.93830871582031,
     "days_until_earnings": 53.666666666666664,
-    "news_sentiment": 0.24630000000000002,
-    "vol_20d": 0.020516503137577146,
+    "news_sentiment": 0.26802000000000004,
+    "vol_20d": 0.02051650313757713,
     "predictions": {
       "5": {
         "pred_return_pct": 0.848,
@@ -5552,9 +5552,9 @@
     "price": 96.09,
     "day_chg_pct": 0.0,
     "sma_50": 98.6680647277832,
-    "sma_200": 110.82623100280762,
+    "sma_200": 110.82623096466064,
     "golden_cross": false,
-    "all_time_high": 150.1652374267578,
+    "all_time_high": 150.16522216796875,
     "days_until_earnings": 60.333333333333336,
     "news_sentiment": 0.24821999999999997,
     "vol_20d": 0.013411225567699487,
@@ -5595,7 +5595,7 @@
     "all_time_high": 315.010009765625,
     "days_until_earnings": 60.333333333333336,
     "news_sentiment": 0.22763999999999998,
-    "vol_20d": 0.014345074505239945,
+    "vol_20d": 0.014345074505239948,
     "predictions": {
       "5": {
         "pred_return_pct": 0.013,
@@ -5628,12 +5628,12 @@
     "price": 157.89,
     "day_chg_pct": -0.139,
     "sma_50": 144.16504638671876,
-    "sma_200": 134.1720296859741,
+    "sma_200": 134.17203060150146,
     "golden_cross": true,
     "all_time_high": 169.13986206054688,
     "days_until_earnings": 68.66666666666667,
-    "news_sentiment": 0.22481999999999996,
-    "vol_20d": 0.012403121135277905,
+    "news_sentiment": 0.26528,
+    "vol_20d": 0.012403121135277894,
     "predictions": {
       "5": {
         "pred_return_pct": -0.146,
@@ -5670,8 +5670,8 @@
     "golden_cross": false,
     "all_time_high": 784.9856567382812,
     "days_until_earnings": 69.33333333333333,
-    "news_sentiment": 0.24188,
-    "vol_20d": 0.04355573023114494,
+    "news_sentiment": 0.37623999999999996,
+    "vol_20d": 0.04355573023114495,
     "predictions": {
       "5": {
         "pred_return_pct": 0.008,
@@ -5704,12 +5704,12 @@
     "price": 386.16,
     "day_chg_pct": 0.466,
     "sma_50": 412.32073852539065,
-    "sma_200": 422.59661117553713,
+    "sma_200": 422.5966117858887,
     "golden_cross": false,
     "all_time_high": 491.7814025878906,
     "days_until_earnings": 55.333333333333336,
     "news_sentiment": 0.21058,
-    "vol_20d": 0.027231338398028625,
+    "vol_20d": 0.027231338398028618,
     "predictions": {
       "5": {
         "pred_return_pct": 0.068,
@@ -5747,7 +5747,7 @@
     "all_time_high": 257.1325378417969,
     "days_until_earnings": 48.333333333333336,
     "news_sentiment": 0.13349999999999998,
-    "vol_20d": 0.019203271532020696,
+    "vol_20d": 0.019203271532020717,
     "predictions": {
       "5": {
         "pred_return_pct": -0.103,
@@ -5818,12 +5818,12 @@
     "price": 80.04,
     "day_chg_pct": -2.899,
     "sma_50": 82.4005551147461,
-    "sma_200": 85.52788967132568,
+    "sma_200": 85.52788959503174,
     "golden_cross": false,
     "all_time_high": 95.73957061767578,
     "days_until_earnings": 47.333333333333336,
-    "news_sentiment": 0.06782,
-    "vol_20d": 0.012415412501003382,
+    "news_sentiment": 0.026539999999999998,
+    "vol_20d": 0.0124154125010034,
     "predictions": {
       "5": {
         "pred_return_pct": 0.139,
@@ -5894,12 +5894,12 @@
     "price": 74.54,
     "day_chg_pct": 1.747,
     "sma_50": 79.29139999389649,
-    "sma_200": 75.79185438156128,
+    "sma_200": 75.79185441970826,
     "golden_cross": true,
     "all_time_high": 88.62000274658203,
     "days_until_earnings": 47.333333333333336,
     "news_sentiment": 0.3579,
-    "vol_20d": 0.04360928064454806,
+    "vol_20d": 0.04360928064454807,
     "predictions": {
       "5": {
         "pred_return_pct": -0.041,
@@ -5932,12 +5932,12 @@
     "price": 50.17,
     "day_chg_pct": -2.012,
     "sma_50": 54.253656158447264,
-    "sma_200": 60.268190212249756,
+    "sma_200": 60.26819026947022,
     "golden_cross": false,
-    "all_time_high": 80.09078216552734,
+    "all_time_high": 80.09078979492188,
     "days_until_earnings": 55.333333333333336,
-    "news_sentiment": 0.34365999999999997,
-    "vol_20d": 0.026136453101314926,
+    "news_sentiment": 0.2673,
+    "vol_20d": 0.026136453101314933,
     "predictions": {
       "5": {
         "pred_return_pct": -0.096,
@@ -5970,12 +5970,12 @@
     "price": 530.0,
     "day_chg_pct": -0.038,
     "sma_50": 645.2557641601562,
-    "sma_200": 787.8632794189454,
+    "sma_200": 787.8632788085938,
     "golden_cross": false,
     "all_time_high": 1060.40625,
     "days_until_earnings": 53.333333333333336,
-    "news_sentiment": -0.06154,
-    "vol_20d": 0.03439816512647004,
+    "news_sentiment": -0.09058,
+    "vol_20d": 0.034398165126470044,
     "predictions": {
       "5": {
         "pred_return_pct": 0.147,
@@ -6008,12 +6008,12 @@
     "price": 425.55,
     "day_chg_pct": 0.693,
     "sma_50": 476.35930297851564,
-    "sma_200": 577.6284204101562,
+    "sma_200": 577.6284190368652,
     "golden_cross": false,
-    "all_time_high": 721.1055297851562,
+    "all_time_high": 721.10546875,
     "days_until_earnings": 55.333333333333336,
-    "news_sentiment": -0.04614,
-    "vol_20d": 0.028064285828769017,
+    "news_sentiment": -0.08024,
+    "vol_20d": 0.02806428582876904,
     "predictions": {
       "5": {
         "pred_return_pct": -0.176,
@@ -6046,12 +6046,12 @@
     "price": 126.85,
     "day_chg_pct": -1.735,
     "sma_50": 125.18108245849609,
-    "sma_200": 123.46866512298584,
+    "sma_200": 123.46866470336914,
     "golden_cross": true,
     "all_time_high": 132.1699981689453,
     "days_until_earnings": 60.333333333333336,
-    "news_sentiment": 0.36760000000000004,
-    "vol_20d": 0.008263860971669852,
+    "news_sentiment": 0.21474000000000001,
+    "vol_20d": 0.008263860971669855,
     "predictions": {
       "5": {
         "pred_return_pct": -0.135,
@@ -6084,12 +6084,12 @@
     "price": 639.48,
     "day_chg_pct": 1.307,
     "sma_50": 683.0157946777343,
-    "sma_200": 766.8895123291015,
+    "sma_200": 766.8895126342774,
     "golden_cross": false,
     "all_time_high": 942.7565307617188,
     "days_until_earnings": 76.33333333333333,
     "news_sentiment": 0.22633999999999999,
-    "vol_20d": 0.03146785630163457,
+    "vol_20d": 0.031467856301634546,
     "predictions": {
       "5": {
         "pred_return_pct": 0.212,
@@ -6127,7 +6127,7 @@
     "all_time_high": 115.9549331665039,
     "days_until_earnings": 62.333333333333336,
     "news_sentiment": 0.27118000000000003,
-    "vol_20d": 0.01589952948129741,
+    "vol_20d": 0.015899529481297414,
     "predictions": {
       "5": {
         "pred_return_pct": 0.17,
@@ -6160,12 +6160,12 @@
     "price": 1098.47,
     "day_chg_pct": 1.843,
     "sma_50": 1280.7633618164064,
-    "sma_200": 1586.5518780517577,
+    "sma_200": 1586.5518884277344,
     "golden_cross": false,
     "all_time_high": 2063.662353515625,
     "days_until_earnings": 69.66666666666667,
     "news_sentiment": 0.5196799999999999,
-    "vol_20d": 0.0461957723666025,
+    "vol_20d": 0.04619577236660252,
     "predictions": {
       "5": {
         "pred_return_pct": -0.191,
@@ -6200,9 +6200,9 @@
     "sma_50": 48.19980010986328,
     "sma_200": 49.47824998855591,
     "golden_cross": false,
-    "all_time_high": 82.64336395263672,
+    "all_time_high": 82.64337158203125,
     "days_until_earnings": 70.33333333333333,
-    "news_sentiment": 0.06582000000000002,
+    "news_sentiment": 0.10140000000000002,
     "vol_20d": 0.03409480309688135,
     "predictions": {
       "5": {
@@ -6279,7 +6279,7 @@
     "all_time_high": 158.75999450683594,
     "days_until_earnings": 54.333333333333336,
     "news_sentiment": 0.42698,
-    "vol_20d": 0.02652445721872447,
+    "vol_20d": 0.026524457218724474,
     "predictions": {
       "5": {
         "pred_return_pct": 0.269,
@@ -6314,9 +6314,9 @@
     "sma_50": 36.41719993591309,
     "sma_200": 36.01139841079712,
     "golden_cross": true,
-    "all_time_high": 69.9129409790039,
+    "all_time_high": 69.91294860839844,
     "days_until_earnings": 75.33333333333333,
-    "news_sentiment": 0.27,
+    "news_sentiment": 0.16556,
     "vol_20d": 0.023698045399257944,
     "predictions": {
       "5": {
@@ -6354,7 +6354,7 @@
     "golden_cross": false,
     "all_time_high": 437.510009765625,
     "days_until_earnings": 76.66666666666667,
-    "news_sentiment": 0.19361999999999996,
+    "news_sentiment": 0.26676,
     "vol_20d": 0.060536296540658466,
     "predictions": {
       "5": {
@@ -6430,7 +6430,7 @@
     "golden_cross": false,
     "all_time_high": 82.08999633789062,
     "days_until_earnings": 75.66666666666667,
-    "news_sentiment": -0.37796,
+    "news_sentiment": -0.12944,
     "vol_20d": 0.07863841601084626,
     "predictions": {
       "5": {
@@ -6620,7 +6620,7 @@
     "golden_cross": false,
     "all_time_high": 32.209999084472656,
     "days_until_earnings": 49.333333333333336,
-    "news_sentiment": 0.16812,
+    "news_sentiment": 0.16846,
     "vol_20d": 0.032246517009685026,
     "predictions": {
       "5": {
@@ -6658,7 +6658,7 @@
     "golden_cross": false,
     "all_time_high": 390.0,
     "days_until_earnings": 60.333333333333336,
-    "news_sentiment": 0.2949,
+    "news_sentiment": 0.24026,
     "vol_20d": 0.03630118813412552,
     "predictions": {
       "5": {
@@ -6730,12 +6730,12 @@
     "price": 55.49,
     "day_chg_pct": 1.705,
     "sma_50": 56.9938786315918,
-    "sma_200": 51.22792947769165,
+    "sma_200": 51.22792936325073,
     "golden_cross": true,
-    "all_time_high": 304.3910827636719,
+    "all_time_high": 304.39111328125,
     "days_until_earnings": 53.333333333333336,
-    "news_sentiment": 0.17144,
-    "vol_20d": 0.02255582775272125,
+    "news_sentiment": 0.04340000000000001,
+    "vol_20d": 0.022555827752721243,
     "predictions": {
       "5": {
         "pred_return_pct": 0.315,
@@ -6768,12 +6768,12 @@
     "price": 429.4,
     "day_chg_pct": -0.258,
     "sma_50": 411.3824932861328,
-    "sma_200": 355.6987614440918,
+    "sma_200": 355.69876190185545,
     "golden_cross": true,
     "all_time_high": 439.7200012207031,
     "days_until_earnings": 46.666666666666664,
-    "news_sentiment": 0.17536000000000002,
-    "vol_20d": 0.014306679179380647,
+    "news_sentiment": 0.2807,
+    "vol_20d": 0.014306679179380666,
     "predictions": {
       "5": {
         "pred_return_pct": -0.201,
@@ -6806,12 +6806,12 @@
     "price": 661.33,
     "day_chg_pct": -0.303,
     "sma_50": 634.9543811035156,
-    "sma_200": 553.0597508239746,
+    "sma_200": 553.0597499084473,
     "golden_cross": true,
     "all_time_high": 677.4299926757812,
     "days_until_earnings": 48.333333333333336,
     "news_sentiment": 0.16632,
-    "vol_20d": 0.013416331507596182,
+    "vol_20d": 0.013416331507596177,
     "predictions": {
       "5": {
         "pred_return_pct": -0.203,
@@ -6886,7 +6886,7 @@
     "golden_cross": false,
     "all_time_high": 100.0999984741211,
     "days_until_earnings": 54.333333333333336,
-    "news_sentiment": 0.08449999999999998,
+    "news_sentiment": -0.13802,
     "vol_20d": 0.016316834210153355,
     "predictions": {
       "5": {
@@ -6962,7 +6962,7 @@
     "golden_cross": false,
     "all_time_high": 263.45001220703125,
     "days_until_earnings": 75.33333333333333,
-    "news_sentiment": -0.18902000000000002,
+    "news_sentiment": 0.20229999999999998,
     "vol_20d": 0.04716629235598431,
     "predictions": {
       "5": {
@@ -7038,7 +7038,7 @@
     "golden_cross": false,
     "all_time_high": 419.7799987792969,
     "days_until_earnings": 62.666666666666664,
-    "news_sentiment": 0.11046,
+    "news_sentiment": -0.014179999999999998,
     "vol_20d": 0.05336446729784885,
     "predictions": {
       "5": {
@@ -7076,7 +7076,7 @@
     "golden_cross": false,
     "all_time_high": 154.72000122070312,
     "days_until_earnings": 76.66666666666667,
-    "news_sentiment": -0.12974,
+    "news_sentiment": -0.15533999999999998,
     "vol_20d": 0.08021572261335823,
     "predictions": {
       "5": {
@@ -7150,10 +7150,10 @@
     "sma_50": 380.2342340087891,
     "sma_200": 368.7461686706543,
     "golden_cross": true,
-    "all_time_high": 592.2863159179688,
+    "all_time_high": 592.2864379882812,
     "days_until_earnings": 32.333333333333336,
-    "news_sentiment": 0.0854,
-    "vol_20d": 0.03223472083151704,
+    "news_sentiment": 0.0262,
+    "vol_20d": 0.03223472083151703,
     "predictions": {
       "5": {
         "pred_return_pct": 1.175,
@@ -7224,12 +7224,12 @@
     "price": 1374.86,
     "day_chg_pct": 0.356,
     "sma_50": 1332.2499145507813,
-    "sma_200": 1140.857530822754,
+    "sma_200": 1140.8575286865234,
     "golden_cross": true,
     "all_time_high": 1443.5,
     "days_until_earnings": 54.333333333333336,
-    "news_sentiment": 0.1406,
-    "vol_20d": 0.01628833885734547,
+    "news_sentiment": 0.16514,
+    "vol_20d": 0.016288338857345465,
     "predictions": {
       "5": {
         "pred_return_pct": 0.167,
@@ -7262,12 +7262,12 @@
     "price": 290.78,
     "day_chg_pct": -0.771,
     "sma_50": 286.25022094726563,
-    "sma_200": 244.79245399475099,
+    "sma_200": 244.79245368957518,
     "golden_cross": true,
     "all_time_high": 300.2799987792969,
     "days_until_earnings": 54.333333333333336,
-    "news_sentiment": 0.14892,
-    "vol_20d": 0.014035406456083718,
+    "news_sentiment": -0.04762,
+    "vol_20d": 0.014035406456083711,
     "predictions": {
       "5": {
         "pred_return_pct": 0.397,
@@ -7300,12 +7300,12 @@
     "price": 258.48,
     "day_chg_pct": 0.502,
     "sma_50": 266.39213317871094,
-    "sma_200": 250.26474876403807,
+    "sma_200": 250.26474868774415,
     "golden_cross": true,
     "all_time_high": 284.33209228515625,
     "days_until_earnings": 46.333333333333336,
-    "news_sentiment": 0.06952,
-    "vol_20d": 0.015076312149770442,
+    "news_sentiment": 0.03486,
+    "vol_20d": 0.015076312149770465,
     "predictions": {
       "5": {
         "pred_return_pct": 0.974,
@@ -7338,12 +7338,12 @@
     "price": 40.67,
     "day_chg_pct": 0.246,
     "sma_50": 39.79900001525879,
-    "sma_200": 42.06990264892578,
+    "sma_200": 42.06990272521973,
     "golden_cross": false,
-    "all_time_high": 135.66346740722656,
+    "all_time_high": 135.66348266601562,
     "days_until_earnings": 54.333333333333336,
-    "news_sentiment": -0.05464,
-    "vol_20d": 0.01868811174024995,
+    "news_sentiment": 0.10446,
+    "vol_20d": 0.018688111740249987,
     "predictions": {
       "5": {
         "pred_return_pct": -0.683,
@@ -7646,7 +7646,7 @@
     "golden_cross": true,
     "all_time_high": 216.74000549316406,
     "days_until_earnings": 60.666666666666664,
-    "news_sentiment": 0.36465999999999993,
+    "news_sentiment": 0.27657999999999994,
     "vol_20d": 0.047425144173341635,
     "predictions": {
       "5": {
@@ -7682,10 +7682,10 @@
     "sma_50": 447.8719763183594,
     "sma_200": 418.3693054199219,
     "golden_cross": true,
-    "all_time_high": 526.9768676757812,
+    "all_time_high": 526.9769897460938,
     "days_until_earnings": 60.333333333333336,
     "news_sentiment": 0.013360000000000006,
-    "vol_20d": 0.0164496454220306,
+    "vol_20d": 0.016449645422030583,
     "predictions": {
       "5": {
         "pred_return_pct": -0.046,
@@ -7718,12 +7718,12 @@
     "price": 240.53,
     "day_chg_pct": -0.792,
     "sma_50": 232.77708251953126,
-    "sma_200": 225.2214200592041,
+    "sma_200": 225.2214199066162,
     "golden_cross": true,
     "all_time_high": 246.32481384277344,
     "days_until_earnings": 47.666666666666664,
     "news_sentiment": 0.11948,
-    "vol_20d": 0.00829948251003829,
+    "vol_20d": 0.008299482510038286,
     "predictions": {
       "5": {
         "pred_return_pct": -0.175,
@@ -7756,12 +7756,12 @@
     "price": 57.27,
     "day_chg_pct": -2.668,
     "sma_50": 56.790699615478516,
-    "sma_200": 55.44928232192993,
+    "sma_200": 55.44928237915039,
     "golden_cross": true,
     "all_time_high": 59.09000015258789,
     "days_until_earnings": 53.333333333333336,
-    "news_sentiment": 0.09383999999999999,
-    "vol_20d": 0.013227866693364338,
+    "news_sentiment": -0.020540000000000003,
+    "vol_20d": 0.013227866693364327,
     "predictions": {
       "5": {
         "pred_return_pct": -0.125,
@@ -7794,12 +7794,12 @@
     "price": 302.9,
     "day_chg_pct": -0.092,
     "sma_50": 329.91479858398435,
-    "sma_200": 323.74831680297854,
+    "sma_200": 323.74831649780276,
     "golden_cross": true,
     "all_time_high": 363.3671875,
     "days_until_earnings": 34.333333333333336,
-    "news_sentiment": -0.08024,
-    "vol_20d": 0.014654456922348638,
+    "news_sentiment": -0.047439999999999996,
+    "vol_20d": 0.014654456922348631,
     "predictions": {
       "5": {
         "pred_return_pct": 0.8,
@@ -7836,8 +7836,8 @@
     "golden_cross": false,
     "all_time_high": 64.04652404785156,
     "days_until_earnings": 35.333333333333336,
-    "news_sentiment": 0.018820000000000014,
-    "vol_20d": 0.013006965284056862,
+    "news_sentiment": -0.1551,
+    "vol_20d": 0.013006965284056869,
     "predictions": {
       "5": {
         "pred_return_pct": 0.715,
@@ -7874,7 +7874,7 @@
     "golden_cross": false,
     "all_time_high": 2613.6298828125,
     "days_until_earnings": 76.66666666666667,
-    "news_sentiment": 0.0113,
+    "news_sentiment": -0.05234,
     "vol_20d": 0.02390768001216757,
     "predictions": {
       "5": {
@@ -8024,7 +8024,7 @@
     "sma_50": 8.518400030136108,
     "sma_200": 10.429600007534027,
     "golden_cross": false,
-    "all_time_high": 30.138378143310547,
+    "all_time_high": 30.13837432861328,
     "days_until_earnings": 48.333333333333336,
     "news_sentiment": -0.057079999999999985,
     "vol_20d": 0.04062803085745473,
@@ -8060,12 +8060,12 @@
     "price": 350.25,
     "day_chg_pct": 1.071,
     "sma_50": 328.02720031738284,
-    "sma_200": 299.98591361999513,
+    "sma_200": 299.98591407775876,
     "golden_cross": true,
     "all_time_high": 360.07000732421875,
     "days_until_earnings": 55.333333333333336,
     "news_sentiment": 0.19412,
-    "vol_20d": 0.015298353862712458,
+    "vol_20d": 0.015298353862712442,
     "predictions": {
       "5": {
         "pred_return_pct": -0.449,
@@ -8136,12 +8136,12 @@
     "price": 293.69,
     "day_chg_pct": 2.861,
     "sma_50": 294.4470733642578,
-    "sma_200": 303.40970260620117,
+    "sma_200": 303.40970222473146,
     "golden_cross": false,
     "all_time_high": 425.6726989746094,
     "days_until_earnings": 61.333333333333336,
     "news_sentiment": 0.03086,
-    "vol_20d": 0.015580522665248748,
+    "vol_20d": 0.015580522665248772,
     "predictions": {
       "5": {
         "pred_return_pct": 0.295,
@@ -8212,12 +8212,12 @@
     "price": 55.46,
     "day_chg_pct": -0.556,
     "sma_50": 61.92558540344238,
-    "sma_200": 66.25003440856933,
+    "sma_200": 66.2500345993042,
     "golden_cross": false,
     "all_time_high": 82.4120101928711,
     "days_until_earnings": 27.333333333333332,
     "news_sentiment": 0.15676,
-    "vol_20d": 0.030841321751444488,
+    "vol_20d": 0.03084132175144448,
     "predictions": {
       "5": {
         "pred_return_pct": 0.63,
@@ -8250,12 +8250,12 @@
     "price": 24.45,
     "day_chg_pct": 1.368,
     "sma_50": 22.32320011138916,
-    "sma_200": 18.843557829856874,
+    "sma_200": 18.8435578584671,
     "golden_cross": true,
     "all_time_high": 38.432437896728516,
     "days_until_earnings": 76.33333333333333,
     "news_sentiment": 0.36192,
-    "vol_20d": 0.03162811968081421,
+    "vol_20d": 0.031628119680814214,
     "predictions": {
       "5": {
         "pred_return_pct": 0.342,
@@ -8293,7 +8293,7 @@
     "all_time_high": 59.459999084472656,
     "days_until_earnings": 77.33333333333333,
     "news_sentiment": 0.27590000000000003,
-    "vol_20d": 0.0020092959340589777,
+    "vol_20d": 0.002009295934058962,
     "predictions": {
       "5": {
         "pred_return_pct": -0.065,
@@ -8326,12 +8326,12 @@
     "price": 198.47,
     "day_chg_pct": -5.526,
     "sma_50": 215.05412506103517,
-    "sma_200": 195.58614921569824,
+    "sma_200": 195.58614913940428,
     "golden_cross": true,
     "all_time_high": 233.58030700683594,
     "days_until_earnings": 49.333333333333336,
-    "news_sentiment": -0.020100000000000007,
-    "vol_20d": 0.017501733698325327,
+    "news_sentiment": 0.10530000000000002,
+    "vol_20d": 0.017501733698325337,
     "predictions": {
       "5": {
         "pred_return_pct": 1.041,
@@ -8364,12 +8364,12 @@
     "price": 179.43,
     "day_chg_pct": 1.053,
     "sma_50": 172.64640014648438,
-    "sma_200": 215.8157225036621,
+    "sma_200": 215.81572326660157,
     "golden_cross": false,
     "all_time_high": 307.5337219238281,
     "days_until_earnings": 75.33333333333333,
     "news_sentiment": 0.22866,
-    "vol_20d": 0.047562602853884375,
+    "vol_20d": 0.04756260285388433,
     "predictions": {
       "5": {
         "pred_return_pct": -0.687,
@@ -8402,12 +8402,12 @@
     "price": 63.72,
     "day_chg_pct": 3.728,
     "sma_50": 62.987772674560546,
-    "sma_200": 69.0863656425476,
+    "sma_200": 69.08636587142945,
     "golden_cross": false,
-    "all_time_high": 97.00544738769531,
+    "all_time_high": 97.00543975830078,
     "days_until_earnings": 67.33333333333333,
     "news_sentiment": -0.10533999999999999,
-    "vol_20d": 0.03182708674013769,
+    "vol_20d": 0.0318270867401377,
     "predictions": {
       "5": {
         "pred_return_pct": -0.275,
@@ -8444,7 +8444,7 @@
     "golden_cross": true,
     "all_time_high": 592.9400024414062,
     "days_until_earnings": 80.20833333333333,
-    "news_sentiment": 0.1127,
+    "news_sentiment": 0.1654,
     "vol_20d": 0.008346098147701826,
     "predictions": {
       "5": {
@@ -8478,12 +8478,12 @@
     "price": 1048.88,
     "day_chg_pct": -1.636,
     "sma_50": 1015.6053784179687,
-    "sma_200": 958.1784524536133,
+    "sma_200": 958.1784518432618,
     "golden_cross": true,
     "all_time_high": 1105.0400390625,
     "days_until_earnings": 83.66666666666667,
-    "news_sentiment": 0.07366000000000002,
-    "vol_20d": 0.010808801696568686,
+    "news_sentiment": 0.26769999999999994,
+    "vol_20d": 0.010808801696568681,
     "predictions": {
       "5": {
         "pred_return_pct": 0.24,
@@ -8520,7 +8520,7 @@
     "golden_cross": false,
     "all_time_high": 109.7300033569336,
     "days_until_earnings": null,
-    "news_sentiment": 0.14543999999999999,
+    "news_sentiment": 0.30382,
     "vol_20d": 0.022492951065376653,
     "predictions": {
       "5": {
@@ -8554,12 +8554,12 @@
     "price": 48.29,
     "day_chg_pct": 1.45,
     "sma_50": 49.67879981994629,
-    "sma_200": 52.38524875640869,
+    "sma_200": 52.38524871826172,
     "golden_cross": false,
-    "all_time_high": 72.66712188720703,
+    "all_time_high": 72.6671371459961,
     "days_until_earnings": 54.666666666666664,
     "news_sentiment": 0.021719999999999996,
-    "vol_20d": 0.01710172515408365,
+    "vol_20d": 0.01710172515408367,
     "predictions": {
       "5": {
         "pred_return_pct": 0.013,
@@ -8594,9 +8594,9 @@
     "sma_50": 12.411599979400634,
     "sma_200": 11.247449982166291,
     "golden_cross": true,
-    "all_time_high": 98.06120300292969,
+    "all_time_high": 98.06122589111328,
     "days_until_earnings": 59.333333333333336,
-    "news_sentiment": 0.11956,
+    "news_sentiment": 0.10537999999999999,
     "vol_20d": 0.03936958303234535,
     "predictions": {
       "5": {
@@ -8630,12 +8630,12 @@
     "price": 102.76,
     "day_chg_pct": -1.372,
     "sma_50": 103.00177291870118,
-    "sma_200": 100.51905773162842,
+    "sma_200": 100.51905799865723,
     "golden_cross": true,
-    "all_time_high": 110.88423919677734,
+    "all_time_high": 110.88424682617188,
     "days_until_earnings": 47.666666666666664,
-    "news_sentiment": 0.28276,
-    "vol_20d": 0.017158246036816344,
+    "news_sentiment": 0.24718,
+    "vol_20d": 0.017158246036816312,
     "predictions": {
       "5": {
         "pred_return_pct": -0.04,
@@ -8668,9 +8668,9 @@
     "price": 75.26,
     "day_chg_pct": 3.879,
     "sma_50": 82.74859985351563,
-    "sma_200": 86.47479187011719,
+    "sma_200": 86.47479179382324,
     "golden_cross": false,
-    "all_time_high": 244.56118774414062,
+    "all_time_high": 244.56114196777344,
     "days_until_earnings": 69.66666666666667,
     "news_sentiment": 0.28887999999999997,
     "vol_20d": 0.038059329438661464,
@@ -8706,7 +8706,7 @@
     "price": 48.12,
     "day_chg_pct": 1.156,
     "sma_50": 51.024588623046874,
-    "sma_200": 50.89977376937866,
+    "sma_200": 50.8997737121582,
     "golden_cross": true,
     "all_time_high": 55.33675003051758,
     "days_until_earnings": null,
@@ -8744,12 +8744,12 @@
     "price": 55.23,
     "day_chg_pct": 0.181,
     "sma_50": 56.346457901000974,
-    "sma_200": 55.0777646446228,
+    "sma_200": 55.07776460647583,
     "golden_cross": true,
     "all_time_high": 57.87034225463867,
     "days_until_earnings": null,
     "news_sentiment": 0.13924,
-    "vol_20d": 0.012350571380431863,
+    "vol_20d": 0.012350571380431864,
     "predictions": {
       "5": {
         "pred_return_pct": 0.141,
@@ -8781,13 +8781,13 @@
     "name": "JPMorgan Nasdaq Equity Premium Income ETF",
     "price": 52.86,
     "day_chg_pct": 1.245,
-    "sma_50": 55.98845489501953,
-    "sma_200": 55.606802768707276,
+    "sma_50": 55.98845474243164,
+    "sma_200": 55.606802711486814,
     "golden_cross": true,
-    "all_time_high": 59.98329544067383,
+    "all_time_high": 59.983299255371094,
     "days_until_earnings": null,
     "news_sentiment": -0.04108,
-    "vol_20d": 0.023549549384969195,
+    "vol_20d": 0.023549549384969202,
     "predictions": {
       "5": {
         "pred_return_pct": 0.389,
@@ -8820,12 +8820,12 @@
     "price": 49.94,
     "day_chg_pct": 1.216,
     "sma_50": 53.113068084716794,
-    "sma_200": 52.86184103012085,
+    "sma_200": 52.86184129714966,
     "golden_cross": true,
     "all_time_high": 57.641841888427734,
     "days_until_earnings": null,
     "news_sentiment": 0.014499999999999996,
-    "vol_20d": 0.02465422194424208,
+    "vol_20d": 0.02465422194424207,
     "predictions": {
       "5": {
         "pred_return_pct": 0.38,
@@ -8857,13 +8857,13 @@
     "name": "REX FANG & Innovation Equity Premium Income ETF",
     "price": 34.52,
     "day_chg_pct": 1.859,
-    "sma_50": 37.34861572265625,
-    "sma_200": 37.59802734375,
+    "sma_50": 37.34861549377442,
+    "sma_200": 37.5980277633667,
     "golden_cross": false,
-    "all_time_high": 41.73265838623047,
+    "all_time_high": 41.732662200927734,
     "days_until_earnings": null,
     "news_sentiment": 0.0,
-    "vol_20d": 0.02882297095195124,
+    "vol_20d": 0.02882302041737261,
     "predictions": {
       "5": {
         "pred_return_pct": 0.084,
@@ -8896,12 +8896,12 @@
     "price": 18.43,
     "day_chg_pct": -1.759,
     "sma_50": 27.625918083190918,
-    "sma_200": 28.275276870727538,
+    "sma_200": 28.275276803970335,
     "golden_cross": false,
     "all_time_high": 46.66548538208008,
     "days_until_earnings": null,
     "news_sentiment": 0.6124,
-    "vol_20d": 0.03958042303743524,
+    "vol_20d": 0.03958042303743521,
     "predictions": {
       "5": {
         "pred_return_pct": 1.452,
@@ -8933,10 +8933,10 @@
     "name": "Global X S&P 500 Covered Call ETF",
     "price": 38.78,
     "day_chg_pct": 0.466,
-    "sma_50": 40.15800437927246,
-    "sma_200": 39.14130325317383,
+    "sma_50": 40.15800399780274,
+    "sma_200": 39.14130292892456,
     "golden_cross": true,
-    "all_time_high": 41.27095413208008,
+    "all_time_high": 41.27095031738281,
     "days_until_earnings": null,
     "news_sentiment": -0.044700000000000004,
     "vol_20d": 0.012068615024003406,
@@ -8972,12 +8972,12 @@
     "price": 34.02,
     "day_chg_pct": -0.961,
     "sma_50": 34.569944610595705,
-    "sma_200": 32.48912974357605,
+    "sma_200": 32.48912964820862,
     "golden_cross": true,
     "all_time_high": 35.92496109008789,
     "days_until_earnings": null,
-    "news_sentiment": 0.09383999999999999,
-    "vol_20d": 0.010864131341511745,
+    "news_sentiment": 0.12942,
+    "vol_20d": 0.010864131341511749,
     "predictions": {
       "5": {
         "pred_return_pct": 0.445,
@@ -9010,12 +9010,12 @@
     "price": 77.78,
     "day_chg_pct": -0.435,
     "sma_50": 79.4766000366211,
-    "sma_200": 75.86835220336914,
+    "sma_200": 75.8683522415161,
     "golden_cross": true,
     "all_time_high": 82.54000091552734,
     "days_until_earnings": null,
     "news_sentiment": 0.14192,
-    "vol_20d": 0.009708866797115186,
+    "vol_20d": 0.00970886679711519,
     "predictions": {
       "5": {
         "pred_return_pct": 0.143,
@@ -9048,7 +9048,7 @@
     "price": 158.3,
     "day_chg_pct": -0.497,
     "sma_50": 158.80140014648438,
-    "sma_200": 152.16452880859376,
+    "sma_200": 152.16452865600587,
     "golden_cross": true,
     "all_time_high": 165.02999877929688,
     "days_until_earnings": null,
@@ -9086,12 +9086,12 @@
     "price": 156.12,
     "day_chg_pct": -0.332,
     "sma_50": 160.55720001220703,
-    "sma_200": 157.39932075500488,
+    "sma_200": 157.39932121276854,
     "golden_cross": true,
     "all_time_high": 166.10748291015625,
     "days_until_earnings": null,
     "news_sentiment": 0.0843,
-    "vol_20d": 0.010787252249720502,
+    "vol_20d": 0.010787252249720498,
     "predictions": {
       "5": {
         "pred_return_pct": 0.229,
@@ -9123,13 +9123,13 @@
     "name": "WisdomTree U.S. Quality Dividend Growth Fund",
     "price": 91.72,
     "day_chg_pct": 0.449,
-    "sma_50": 96.80873046875,
-    "sma_200": 95.23182292938232,
+    "sma_50": 96.80873062133789,
+    "sma_200": 95.23182308197022,
     "golden_cross": true,
     "all_time_high": 100.00142669677734,
     "days_until_earnings": null,
     "news_sentiment": 0.24032,
-    "vol_20d": 0.01694576354286692,
+    "vol_20d": 0.016945763542866917,
     "predictions": {
       "5": {
         "pred_return_pct": 0.333,
@@ -9162,12 +9162,12 @@
     "price": 96.2,
     "day_chg_pct": -0.538,
     "sma_50": 100.35480010986328,
-    "sma_200": 99.08577587127685,
+    "sma_200": 99.08577590942383,
     "golden_cross": true,
     "all_time_high": 106.29776763916016,
     "days_until_earnings": null,
     "news_sentiment": 0.0,
-    "vol_20d": 0.01131492894254877,
+    "vol_20d": 0.011314928942548779,
     "predictions": {
       "5": {
         "pred_return_pct": 0.234,
@@ -9204,7 +9204,7 @@
     "golden_cross": true,
     "all_time_high": 759.6599731445312,
     "days_until_earnings": null,
-    "news_sentiment": -0.05464,
+    "news_sentiment": 0.05464,
     "vol_20d": 0.02643863511801651,
     "predictions": {
       "5": {
@@ -9238,12 +9238,12 @@
     "price": 705.29,
     "day_chg_pct": 0.254,
     "sma_50": 748.9189953613281,
-    "sma_200": 733.2408526611329,
+    "sma_200": 733.2408511352539,
     "golden_cross": true,
     "all_time_high": 779.0900268554688,
     "days_until_earnings": null,
-    "news_sentiment": 0.04228,
-    "vol_20d": 0.017464957786909947,
+    "news_sentiment": 0.027739999999999997,
+    "vol_20d": 0.01746495778690994,
     "predictions": {
       "5": {
         "pred_return_pct": 0.36,
@@ -9276,7 +9276,7 @@
     "price": 648.43,
     "day_chg_pct": 0.263,
     "sma_50": 688.4503991699219,
-    "sma_200": 673.9017990112304,
+    "sma_200": 673.9017974853516,
     "golden_cross": true,
     "all_time_high": 716.2000122070312,
     "days_until_earnings": null,
@@ -9314,12 +9314,12 @@
     "price": 708.49,
     "day_chg_pct": 0.26,
     "sma_50": 752.2690002441407,
-    "sma_200": 736.3478485107422,
+    "sma_200": 736.3478466796874,
     "golden_cross": true,
     "all_time_high": 782.5399780273438,
     "days_until_earnings": null,
     "news_sentiment": -0.22821999999999995,
-    "vol_20d": 0.017147550244012384,
+    "vol_20d": 0.01714755024401239,
     "predictions": {
       "5": {
         "pred_return_pct": 0.36,
@@ -9352,12 +9352,12 @@
     "price": 348.38,
     "day_chg_pct": 0.256,
     "sma_50": 368.35400024414065,
-    "sma_200": 361.2863139343262,
+    "sma_200": 361.28631469726565,
     "golden_cross": true,
     "all_time_high": 383.33258056640625,
     "days_until_earnings": null,
     "news_sentiment": 0.033440000000000004,
-    "vol_20d": 0.017060596741421664,
+    "vol_20d": 0.01706059674142167,
     "predictions": {
       "5": {
         "pred_return_pct": 0.36,
@@ -9390,12 +9390,12 @@
     "price": 154.29,
     "day_chg_pct": 0.188,
     "sma_50": 163.42119934082032,
-    "sma_200": 160.38024383544922,
+    "sma_200": 160.380244140625,
     "golden_cross": true,
     "all_time_high": 170.23519897460938,
     "days_until_earnings": null,
     "news_sentiment": 0.21359999999999993,
-    "vol_20d": 0.01713958034305451,
+    "vol_20d": 0.01713958034305452,
     "predictions": {
       "5": {
         "pred_return_pct": 0.361,
@@ -9433,7 +9433,7 @@
     "all_time_high": 29.907453536987305,
     "days_until_earnings": null,
     "news_sentiment": 0.04428,
-    "vol_20d": 0.016952825483191946,
+    "vol_20d": 0.016952825483191953,
     "predictions": {
       "5": {
         "pred_return_pct": 0.276,
@@ -9509,7 +9509,7 @@
     "all_time_high": 161.973876953125,
     "days_until_earnings": null,
     "news_sentiment": 0.08182,
-    "vol_20d": 0.01670558347462898,
+    "vol_20d": 0.016705583474628978,
     "predictions": {
       "5": {
         "pred_return_pct": 0.366,
@@ -9623,7 +9623,7 @@
     "all_time_high": 88.25055694580078,
     "days_until_earnings": null,
     "news_sentiment": 0.14498000000000003,
-    "vol_20d": 0.016200767500507064,
+    "vol_20d": 0.01620076750050707,
     "predictions": {
       "5": {
         "pred_return_pct": 0.376,
@@ -9699,7 +9699,7 @@
     "all_time_high": 28.04131317138672,
     "days_until_earnings": null,
     "news_sentiment": 0.04046,
-    "vol_20d": 0.015567841911796243,
+    "vol_20d": 0.015567841911796254,
     "predictions": {
       "5": {
         "pred_return_pct": 0.152,
@@ -9732,12 +9732,12 @@
     "price": 27.72,
     "day_chg_pct": 0.326,
     "sma_50": 29.378292541503907,
-    "sma_200": 28.785554208755492,
+    "sma_200": 28.785554218292237,
     "golden_cross": true,
     "all_time_high": 30.598922729492188,
     "days_until_earnings": null,
     "news_sentiment": -0.13744,
-    "vol_20d": 0.01798157787204903,
+    "vol_20d": 0.017981577872049022,
     "predictions": {
       "5": {
         "pred_return_pct": 0.276,
@@ -9770,12 +9770,12 @@
     "price": 31.63,
     "day_chg_pct": 0.99,
     "sma_50": 34.11883392333984,
-    "sma_200": 33.56811317443848,
+    "sma_200": 33.56811308860779,
     "golden_cross": true,
     "all_time_high": 36.87074661254883,
     "days_until_earnings": null,
     "news_sentiment": 0.25642,
-    "vol_20d": 0.024088063103213268,
+    "vol_20d": 0.024088063103213257,
     "predictions": {
       "5": {
         "pred_return_pct": 0.397,
@@ -9808,7 +9808,7 @@
     "price": 32.91,
     "day_chg_pct": -0.484,
     "sma_50": 33.954476852416995,
-    "sma_200": 33.11020769119263,
+    "sma_200": 33.11020757675171,
     "golden_cross": true,
     "all_time_high": 35.011165618896484,
     "days_until_earnings": null,
@@ -9846,7 +9846,7 @@
     "price": 78.16,
     "day_chg_pct": 0.839,
     "sma_50": 84.995,
-    "sma_200": 84.31882774353028,
+    "sma_200": 84.31882759094238,
     "golden_cross": true,
     "all_time_high": 92.63999938964844,
     "days_until_earnings": null,
@@ -9884,12 +9884,12 @@
     "price": 217.49,
     "day_chg_pct": -0.494,
     "sma_50": 223.55640014648438,
-    "sma_200": 214.46153175354004,
+    "sma_200": 214.4615316772461,
     "golden_cross": true,
     "all_time_high": 230.97999572753906,
     "days_until_earnings": null,
     "news_sentiment": 0.29794,
-    "vol_20d": 0.0110190240989068,
+    "vol_20d": 0.011019024098906798,
     "predictions": {
       "5": {
         "pred_return_pct": 0.229,
@@ -9922,7 +9922,7 @@
     "price": 122.2,
     "day_chg_pct": 1.125,
     "sma_50": 133.58080001831055,
-    "sma_200": 132.68384826660156,
+    "sma_200": 132.6838482284546,
     "golden_cross": true,
     "all_time_high": 146.1199951171875,
     "days_until_earnings": null,
@@ -9960,12 +9960,12 @@
     "price": 230.21,
     "day_chg_pct": -0.634,
     "sma_50": 236.62480041503906,
-    "sma_200": 227.85549911499024,
+    "sma_200": 227.85549903869628,
     "golden_cross": true,
     "all_time_high": 243.3000030517578,
     "days_until_earnings": null,
     "news_sentiment": 0.37570000000000003,
-    "vol_20d": 0.010989798218982164,
+    "vol_20d": 0.010989798218982159,
     "predictions": {
       "5": {
         "pred_return_pct": 0.229,
@@ -9998,12 +9998,12 @@
     "price": 105.78,
     "day_chg_pct": 1.08,
     "sma_50": 115.64859970092773,
-    "sma_200": 114.82983257293701,
+    "sma_200": 114.82983268737793,
     "golden_cross": true,
     "all_time_high": 126.5,
     "days_until_earnings": null,
     "news_sentiment": 0.30544,
-    "vol_20d": 0.025086233740798488,
+    "vol_20d": 0.025086233740798485,
     "predictions": {
       "5": {
         "pred_return_pct": 0.265,
@@ -10036,12 +10036,12 @@
     "price": 61.68,
     "day_chg_pct": -0.612,
     "sma_50": 63.375999755859375,
-    "sma_200": 61.003607215881345,
+    "sma_200": 61.00360727310181,
     "golden_cross": true,
     "all_time_high": 65.13999938964844,
     "days_until_earnings": null,
     "news_sentiment": 0.29934000000000005,
-    "vol_20d": 0.011114903225135062,
+    "vol_20d": 0.011114903225135071,
     "predictions": {
       "5": {
         "pred_return_pct": 0.147,
@@ -10074,12 +10074,12 @@
     "price": 71.34,
     "day_chg_pct": 0.126,
     "sma_50": 70.61657257080078,
-    "sma_200": 71.17266143798828,
+    "sma_200": 71.1726608657837,
     "golden_cross": false,
-    "all_time_high": 73.27119445800781,
+    "all_time_high": 73.27117919921875,
     "days_until_earnings": null,
     "news_sentiment": 0.21452,
-    "vol_20d": 0.002596607303453213,
+    "vol_20d": 0.0025966073034532104,
     "predictions": {
       "5": {
         "pred_return_pct": 0.207,
@@ -10112,12 +10112,12 @@
     "price": 96.19,
     "day_chg_pct": 0.104,
     "sma_50": 95.17054306030273,
-    "sma_200": 95.95406990051269,
+    "sma_200": 95.95407009124756,
     "golden_cross": false,
-    "all_time_high": 98.56777954101562,
+    "all_time_high": 98.56779479980469,
     "days_until_earnings": null,
     "news_sentiment": 0.10800000000000001,
-    "vol_20d": 0.002735430466630248,
+    "vol_20d": 0.002735430466630249,
     "predictions": {
       "5": {
         "pred_return_pct": 0.15,
@@ -10150,12 +10150,12 @@
     "price": 22.46,
     "day_chg_pct": 0.089,
     "sma_50": 22.23621196746826,
-    "sma_200": 22.418346300125123,
+    "sma_200": 22.418346099853515,
     "golden_cross": false,
-    "all_time_high": 23.109786987304688,
+    "all_time_high": 23.10978126525879,
     "days_until_earnings": null,
     "news_sentiment": 0.0,
-    "vol_20d": 0.0025308431059764547,
+    "vol_20d": 0.002530843105976456,
     "predictions": {
       "5": {
         "pred_return_pct": 0.174,
@@ -10188,7 +10188,7 @@
     "price": 257.45,
     "day_chg_pct": 0.413,
     "sma_50": 274.72480346679686,
-    "sma_200": 268.73762084960936,
+    "sma_200": 268.7376203918457,
     "golden_cross": true,
     "all_time_high": 288.17999267578125,
     "days_until_earnings": null,
@@ -10226,7 +10226,7 @@
     "price": 79.56,
     "day_chg_pct": 0.99,
     "sma_50": 86.75019973754883,
-    "sma_200": 85.76966869354249,
+    "sma_200": 85.7696688079834,
     "golden_cross": true,
     "all_time_high": 95.11000061035156,
     "days_until_earnings": null,
@@ -10269,7 +10269,7 @@
     "all_time_high": 84.15379333496094,
     "days_until_earnings": null,
     "news_sentiment": 0.19754000000000002,
-    "vol_20d": 0.013628776683615892,
+    "vol_20d": 0.013628776683615897,
     "predictions": {
       "5": {
         "pred_return_pct": 0.147,
@@ -10302,7 +10302,7 @@
     "price": 319.97,
     "day_chg_pct": 0.254,
     "sma_50": 338.85000183105467,
-    "sma_200": 331.7755436706543,
+    "sma_200": 331.77554412841795,
     "golden_cross": true,
     "all_time_high": 352.0400085449219,
     "days_until_earnings": null,
@@ -10378,7 +10378,7 @@
     "price": 73.43,
     "day_chg_pct": 1.06,
     "sma_50": 80.2863998413086,
-    "sma_200": 79.72842140197754,
+    "sma_200": 79.7284214401245,
     "golden_cross": true,
     "all_time_high": 87.80999755859375,
     "days_until_earnings": null,
@@ -10421,7 +10421,7 @@
     "all_time_high": 70.13999938964844,
     "days_until_earnings": null,
     "news_sentiment": 0.22508,
-    "vol_20d": 0.029875388749457107,
+    "vol_20d": 0.029875388749457114,
     "predictions": {
       "5": {
         "pred_return_pct": 0.596,
@@ -10608,10 +10608,10 @@
     "sma_50": 55.498799591064454,
     "sma_200": 53.0989465713501,
     "golden_cross": true,
-    "all_time_high": 65.56636810302734,
+    "all_time_high": 65.56637573242188,
     "days_until_earnings": null,
     "news_sentiment": -0.068,
-    "vol_20d": 0.013439754429914222,
+    "vol_20d": 0.013439754429914215,
     "predictions": {
       "5": {
         "pred_return_pct": 0.045,
@@ -10644,12 +10644,12 @@
     "price": 128.52,
     "day_chg_pct": 0.211,
     "sma_50": 127.51779907226563,
-    "sma_200": 117.37786041259766,
+    "sma_200": 117.37786003112792,
     "golden_cross": true,
     "all_time_high": 133.3300018310547,
     "days_until_earnings": null,
     "news_sentiment": 0.2806,
-    "vol_20d": 0.014218782657392006,
+    "vol_20d": 0.014218782657392015,
     "predictions": {
       "5": {
         "pred_return_pct": 0.357,
@@ -10720,12 +10720,12 @@
     "price": 162.47,
     "day_chg_pct": 0.844,
     "sma_50": 156.91,
-    "sma_200": 167.48636741638182,
+    "sma_200": 167.48636764526367,
     "golden_cross": false,
-    "all_time_high": 184.83981323242188,
+    "all_time_high": 184.8397979736328,
     "days_until_earnings": null,
     "news_sentiment": 0.15216,
-    "vol_20d": 0.01742674955198541,
+    "vol_20d": 0.017426749551985418,
     "predictions": {
       "5": {
         "pred_return_pct": 0.074,
@@ -10758,11 +10758,11 @@
     "price": 133.75,
     "day_chg_pct": 3.892,
     "sma_50": 155.05893341064453,
-    "sma_200": 162.0573593902588,
+    "sma_200": 162.05735900878906,
     "golden_cross": false,
     "all_time_high": 218.1940155029297,
     "days_until_earnings": null,
-    "news_sentiment": 0.12530000000000002,
+    "news_sentiment": 0.026679999999999992,
     "vol_20d": 0.05642795130897509,
     "predictions": {
       "5": {
@@ -10796,12 +10796,12 @@
     "price": 381.57,
     "day_chg_pct": 0.771,
     "sma_50": 387.71480041503906,
-    "sma_200": 384.5166668701172,
+    "sma_200": 384.5166664123535,
     "golden_cross": true,
     "all_time_high": 410.2362365722656,
     "days_until_earnings": null,
     "news_sentiment": 0.31766,
-    "vol_20d": 0.01751892341488023,
+    "vol_20d": 0.017518923414880223,
     "predictions": {
       "5": {
         "pred_return_pct": 0.32,
@@ -10834,7 +10834,7 @@
     "price": 162.67,
     "day_chg_pct": -4.916,
     "sma_50": 179.13859985351561,
-    "sma_200": 168.3151357269287,
+    "sma_200": 168.31513595581055,
     "golden_cross": true,
     "all_time_high": 195.4600067138672,
     "days_until_earnings": null,
@@ -10872,12 +10872,12 @@
     "price": 101.63,
     "day_chg_pct": 0.793,
     "sma_50": 114.19039993286133,
-    "sma_200": 111.30850761413575,
+    "sma_200": 111.30850753784179,
     "golden_cross": true,
     "all_time_high": 129.8000030517578,
     "days_until_earnings": null,
     "news_sentiment": -0.07930000000000001,
-    "vol_20d": 0.032463980305346675,
+    "vol_20d": 0.03246398030534666,
     "predictions": {
       "5": {
         "pred_return_pct": 0.487,
