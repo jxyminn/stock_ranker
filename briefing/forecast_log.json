@@ -9361,14 +9361,6 @@
       "logged_at": "2026-12-10"
     },
     {
-      "ticker": "SNDK",
-      "horizon": 5,
-      "price_at_log": 88.4299,
-      "pred_return_pct": -4.74,
-      "prob_up": 0.4307,
-      "logged_at": "2026-12-10"
-    },
-    {
       "ticker": "COHR",
       "horizon": 10,
       "price_at_log": 240.765,
@@ -13775,6 +13767,14 @@
       "pred_return_pct": -3.52,
       "prob_up": 0.407,
       "logged_at": "2026-12-18"
+    },
+    {
+      "ticker": "SNDK",
+      "horizon": 5,
+      "price_at_log": 92.32,
+      "pred_return_pct": -1.883,
+      "prob_up": 0.3827,
+      "logged_at": "2026-12-19"
     }
   ],
   "resolved": [
@@ -58534,6 +58534,19 @@
       "resolved_at": "2026-12-18",
       "price_at_resolution": 8.4,
       "actual_return_pct": 5.528,
+      "direction_correct": false,
+      "classifier_correct": false
+    },
+    {
+      "ticker": "SNDK",
+      "horizon": 5,
+      "price_at_log": 88.4299,
+      "pred_return_pct": -4.74,
+      "prob_up": 0.4307,
+      "logged_at": "2026-12-10",
+      "resolved_at": "2026-12-19",
+      "price_at_resolution": 92.32,
+      "actual_return_pct": 4.399,
       "direction_correct": false,
       "classifier_correct": false
     }
