@@ -1,285 +1,8 @@
 {
-  "generated_at": "2026-12-23T08:47:15.273887+00:00",
-  "tickers_covered": 9,
+  "generated_at": "2026-12-24T08:51:44.807143+00:00",
+  "tickers_covered": 286,
   "tickers_skipped": [
-    "AAPL",
-    "MSFT",
-    "GOOGL",
-    "GOOG",
-    "AMZN",
-    "META",
-    "NVDA",
-    "TSLA",
-    "AVGO",
-    "ORCL",
-    "IBM",
-    "NFLX",
-    "BABA",
-    "DIS",
-    "AMD",
-    "INTC",
-    "TSM",
-    "QCOM",
-    "MU",
-    "ARM",
-    "ASML",
-    "MRVL",
-    "ON",
-    "MPWR",
-    "NVTS",
-    "AMKR",
-    "STX",
-    "WDC",
-    "SNDK",
-    "COHR",
-    "LITE",
-    "VIAV",
-    "CRDO",
-    "ALAB",
-    "AEHR",
-    "AAOI",
-    "AXTI",
-    "PENG",
-    "SKHY",
-    "AMAT",
-    "AMS",
-    "ASM",
-    "CAMT",
-    "FN",
-    "FORM",
-    "GLW",
-    "IPGP",
-    "LASR",
-    "LPTH",
-    "MTSI",
-    "ONTO",
-    "TER",
-    "MKSI",
-    "VRT",
-    "NBIS",
-    "IREN",
-    "CRWV",
-    "APLD",
-    "DOCN",
-    "CIFR",
-    "SMCI",
-    "NET",
-    "ETN",
-    "NVT",
-    "EOSE",
-    "FLNC",
-    "STEM",
-    "ENVX",
-    "MOD",
-    "AAON",
-    "DELL",
-    "HUT",
-    "MVST",
-    "QS",
-    "SLDP",
-    "CRM",
-    "NOW",
-    "SNOW",
-    "MDB",
-    "DDOG",
-    "TEAM",
-    "DT",
-    "FROG",
-    "ESTC",
-    "GTLB",
-    "PD",
-    "FFIV",
-    "AKAM",
-    "FSLY",
-    "NTCT",
-    "RDWR",
-    "PANW",
-    "CRWD",
-    "FTNT",
-    "OKTA",
-    "ZS",
-    "RBRK",
-    "CHKP",
-    "SAP",
-    "ADP",
-    "INTU",
-    "WDAY",
-    "SHOP",
-    "ADBE",
-    "APP",
-    "ADSK",
-    "TWLO",
-    "U",
-    "NTAP",
-    "PATH",
-    "PLTR",
-    "SOUN",
-    "RKLB",
-    "ASTS",
-    "LUNR",
-    "RDW",
-    "UMAC",
-    "AVAV",
-    "ONDS",
-    "KTOS",
-    "RTX",
-    "GD",
-    "LMT",
-    "NOC",
-    "BWXT",
-    "SPCX",
-    "JOBY",
-    "PL",
-    "IRDM",
-    "MNTS",
-    "OUST",
-    "RCAT",
-    "SPCE",
-    "CEG",
-    "VST",
-    "OKLO",
-    "SMR",
-    "NNE",
-    "BE",
-    "GEV",
-    "SU",
-    "XYL",
-    "ECL",
-    "AWK",
-    "PWR",
-    "ROK",
-    "HON",
-    "NEE",
-    "CCJ",
-    "APH",
-    "CARR",
-    "CAT",
-    "CMI",
-    "DUK",
-    "EME",
-    "ETR",
-    "FIX",
-    "FLR",
-    "GNRC",
-    "JCI",
-    "KBR",
-    "MTZ",
-    "IONQ",
-    "RGTI",
-    "QUBT",
-    "INFQ",
-    "QBTS",
-    "SOFI",
-    "UPST",
-    "HOOD",
-    "PYPL",
-    "V",
-    "MA",
-    "CPNG",
-    "UBER",
-    "XPEV",
-    "CRCL",
-    "OSCR",
-    "COIN",
-    "MARA",
-    "RIOT",
-    "UNH",
-    "NU",
-    "LLY",
-    "ABBV",
-    "JNJ",
-    "NVO",
-    "ISRG",
-    "ADPT",
-    "BEAM",
-    "CRSP",
-    "MRNA",
-    "RXRX",
-    "CRBP",
-    "ANET",
-    "SPGI",
-    "WM",
-    "MPLX",
-    "JPM",
-    "BAC",
-    "MELI",
-    "SYM",
-    "ZETA",
-    "TE",
-    "NOK",
-    "WTW",
-    "LOAR",
-    "LAD",
-    "ABG",
-    "CMC",
-    "WWW",
-    "TXNM",
-    "CVX",
-    "FTAI",
-    "SGI",
-    "BRK-B",
-    "COST",
-    "CLF",
-    "SBUX",
-    "OLED",
-    "QQQI",
-    "JEPI",
-    "JEPQ",
-    "GPIQ",
-    "FEPI",
-    "BTCI",
-    "XYLD",
-    "SCHD",
-    "DGRO",
-    "SDY",
-    "VYM",
-    "DGRW",
-    "VYMI",
-    "QQQ",
-    "SPY",
-    "VOO",
-    "IVV",
-    "VTI",
-    "ITOT",
-    "SCHB",
-    "SPTM",
-    "VT",
-    "ACWI",
-    "SPGM",
-    "VXUS",
-    "IXUS",
-    "SCHF",
-    "SCHX",
-    "SCHG",
-    "SCHV",
-    "VUG",
-    "VTV",
-    "IVW",
-    "IVE",
-    "SPYG",
-    "SPYV",
-    "BND",
-    "AGG",
-    "SCHZ",
-    "MGC",
-    "MGK",
-    "VO",
-    "VONE",
-    "VONG",
-    "VOOG",
-    "AIQ",
-    "ARKX",
-    "BLOK",
-    "DRAM",
-    "FBT",
-    "IHI",
-    "PJP",
-    "PKB",
-    "PPA",
-    "SOXX",
-    "VCR",
-    "VDE",
-    "VGT"
+    "IRDM"
   ],
   "models_available": true,
   "is_first_run": false,
@@ -287,40 +10,544 @@
     {
       "ticker": "SALQF",
       "name": "Atlas Salt Inc.",
-      "price": 1.5,
-      "day_chg_pct": 3.448,
+      "price": 1.55,
+      "day_chg_pct": 3.333,
       "notes": [
-        "15d chance-of-gain moved +12pp overnight (now 66%)",
-        "50d forecast moved -3.1pp overnight (now +45.8%)",
+        "15d forecast moved -5.1pp overnight (now +10.6%)",
+        "15d chance-of-gain moved -11pp overnight (now 56%)",
+        "50d forecast moved -7.0pp overnight (now +38.7%)",
+        "50d chance-of-gain moved -13pp overnight (now 52%)",
+        "200d forecast moved +12.6pp overnight (now +67.8%)",
+        "200d chance-of-gain moved +15pp overnight (now 39%)",
         "notably positive headlines (score +0.44)"
+      ]
+    },
+    {
+      "ticker": "IQE.L",
+      "name": "IQE plc",
+      "price": 32.05,
+      "day_chg_pct": 5.601,
+      "notes": [
+        "15d forecast moved +3.7pp overnight (now +5.4%)",
+        "30d forecast moved +6.9pp overnight (now +12.3%)",
+        "30d chance-of-gain moved +17pp overnight (now 58%)",
+        "50d forecast moved -9.4pp overnight (now -1.6%)",
+        "200d forecast moved +5.5pp overnight (now -40.3%)",
+        "200d chance-of-gain moved +12pp overnight (now 33%)"
       ]
     },
     {
       "ticker": "DRO.AX",
       "name": "DroneShield Limited",
-      "price": 1.57,
-      "day_chg_pct": 0.0,
+      "price": 1.535,
+      "day_chg_pct": -2.229,
       "notes": [
-        "15d forecast moved -3.0pp overnight (now +9.4%)",
-        "200d forecast moved +4.9pp overnight (now +14.4%)"
+        "5d chance-of-gain moved -11pp overnight (now 47%)",
+        "50d forecast moved -12.8pp overnight (now +21.1%)",
+        "200d forecast moved +40.5pp overnight (now +55.0%)",
+        "200d chance-of-gain moved +10pp overnight (now 55%)"
       ]
     },
     {
-      "ticker": "LPK.DE",
-      "name": "LPKF Laser & Electronics SE",
-      "price": 8.5,
-      "day_chg_pct": 0.711,
+      "ticker": "SIEGY",
+      "name": "Siemens Aktiengesellschaft",
+      "price": 140.48,
+      "day_chg_pct": 0.883,
       "notes": [
-        "50d forecast moved +4.0pp overnight (now +19.9%)"
+        "30d chance-of-gain moved +8pp overnight (now 61%)",
+        "200d forecast moved +9.6pp overnight (now +8.9%)",
+        "200d chance-of-gain moved +15pp overnight (now 63%)",
+        "notably positive headlines (score +0.41)"
       ]
     },
     {
       "ticker": "UHAL-B",
       "name": "U-Haul Holding Company",
-      "price": 45.93,
-      "day_chg_pct": 0.328,
+      "price": 46.47,
+      "day_chg_pct": 1.176,
+      "notes": [
+        "50d forecast moved -3.3pp overnight (now +3.5%)",
+        "200d forecast moved +13.2pp overnight (now +10.1%)",
+        "200d chance-of-gain moved +8pp overnight (now 59%)",
+        "notably positive headlines (score +0.37)"
+      ]
+    },
+    {
+      "ticker": "AIXA.DE",
+      "name": "AIXTRON SE",
+      "price": 30.12,
+      "day_chg_pct": -0.066,
+      "notes": [
+        "30d chance-of-gain moved +9pp overnight (now 59%)",
+        "200d forecast moved +27.1pp overnight (now +21.2%)",
+        "200d chance-of-gain moved +9pp overnight (now 49%)"
+      ]
+    },
+    {
+      "ticker": "BESI.AS",
+      "name": "BE Semiconductor Industries N.V.",
+      "price": 140.0,
+      "day_chg_pct": 1.302,
+      "notes": [
+        "50d forecast moved -3.5pp overnight (now -0.3%)",
+        "200d forecast moved +16.9pp overnight (now +0.7%)",
+        "200d chance-of-gain moved +9pp overnight (now 49%)"
+      ]
+    },
+    {
+      "ticker": "LPK.DE",
+      "name": "LPKF Laser & Electronics SE",
+      "price": 8.42,
+      "day_chg_pct": -0.237,
+      "notes": [
+        "30d forecast moved +4.0pp overnight (now +12.6%)",
+        "50d forecast moved -7.9pp overnight (now +11.9%)",
+        "200d forecast moved +25.7pp overnight (now -6.8%)"
+      ]
+    },
+    {
+      "ticker": "ABBNY",
+      "name": "ABB Ltd",
+      "price": 81.38,
+      "day_chg_pct": 1.269,
+      "notes": [
+        "50d forecast moved -3.7pp overnight (now +6.3%)",
+        "200d forecast moved +18.1pp overnight (now +29.1%)",
+        "200d chance-of-gain moved +10pp overnight (now 88%)"
+      ]
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard Incorporated",
+      "price": 673.37,
+      "day_chg_pct": 0.521,
+      "notes": [
+        "within 0.6% of its all-time high",
+        "notably positive headlines (score +0.57)"
+      ]
+    },
+    {
+      "ticker": "MPLX",
+      "name": "MPLX LP",
+      "price": 58.64,
+      "day_chg_pct": 0.342,
+      "notes": [
+        "within 0.8% of its all-time high",
+        "notably positive headlines (score +0.39)"
+      ]
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix, Inc.",
+      "price": 64.75,
+      "day_chg_pct": 2.453,
+      "notes": [
+        "notably positive headlines (score +0.53)"
+      ]
+    },
+    {
+      "ticker": "DIS",
+      "name": "The Walt Disney Company",
+      "price": 134.94,
+      "day_chg_pct": 2.111,
+      "notes": [
+        "notably positive headlines (score +0.48)"
+      ]
+    },
+    {
+      "ticker": "NVTS",
+      "name": "Navitas Semiconductor Corporation",
+      "price": 7.09,
+      "day_chg_pct": -0.839,
+      "notes": [
+        "notably positive headlines (score +0.37)"
+      ]
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials, Inc.",
+      "price": 302.12,
+      "day_chg_pct": 0.723,
+      "notes": [
+        "notably negative headlines (score -0.36)"
+      ]
+    },
+    {
+      "ticker": "ASM",
+      "name": "Avino Silver & Gold Mines Ltd.",
+      "price": 3.99,
+      "day_chg_pct": 4.45,
+      "notes": [
+        "notably positive headlines (score +0.45)"
+      ]
+    },
+    {
+      "ticker": "LPTH",
+      "name": "LightPath Technologies, Inc.",
+      "price": 7.0,
+      "day_chg_pct": -4.241,
+      "notes": [
+        "notably positive headlines (score +0.38)"
+      ]
+    },
+    {
+      "ticker": "ONTO",
+      "name": "Onto Innovation Inc.",
+      "price": 171.42,
+      "day_chg_pct": 1.438,
+      "notes": [
+        "notably positive headlines (score +0.40)"
+      ]
+    },
+    {
+      "ticker": "NET",
+      "name": "Cloudflare, Inc.",
+      "price": 395.37,
+      "day_chg_pct": 1.745,
+      "notes": [
+        "within 0.7% of its all-time high"
+      ]
+    },
+    {
+      "ticker": "SNOW",
+      "name": "Snowflake Inc.",
+      "price": 292.95,
+      "day_chg_pct": -0.557,
       "notes": [
         "notably positive headlines (score +0.36)"
+      ]
+    },
+    {
+      "ticker": "FROG",
+      "name": "JFrog Ltd.",
+      "price": 117.45,
+      "day_chg_pct": 1.442,
+      "notes": [
+        "notably positive headlines (score +0.39)"
+      ]
+    },
+    {
+      "ticker": "PD",
+      "name": "PagerDuty, Inc.",
+      "price": 16.53,
+      "day_chg_pct": -2.073,
+      "notes": [
+        "notably positive headlines (score +0.36)"
+      ]
+    },
+    {
+      "ticker": "FFIV",
+      "name": "F5, Inc.",
+      "price": 448.04,
+      "day_chg_pct": 0.708,
+      "notes": [
+        "notably positive headlines (score +0.38)"
+      ]
+    },
+    {
+      "ticker": "RDWR",
+      "name": "Radware Ltd.",
+      "price": 47.48,
+      "day_chg_pct": 1.475,
+      "notes": [
+        "within 0.0% of its all-time high"
+      ]
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "price": 496.6,
+      "day_chg_pct": 0.755,
+      "notes": [
+        "within 0.0% of its all-time high"
+      ]
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet, Inc.",
+      "price": 199.41,
+      "day_chg_pct": 1.362,
+      "notes": [
+        "within 0.0% of its all-time high"
+      ]
+    },
+    {
+      "ticker": "RBRK",
+      "name": "RBRK",
+      "price": 141.25,
+      "day_chg_pct": 0.627,
+      "notes": [
+        "within 0.0% of its all-time high"
+      ]
+    },
+    {
+      "ticker": "SHOP",
+      "name": "Shopify Inc.",
+      "price": 178.48,
+      "day_chg_pct": 1.403,
+      "notes": [
+        "within 0.4% of its all-time high"
+      ]
+    },
+    {
+      "ticker": "U",
+      "name": "Unity Software Inc.",
+      "price": 51.38,
+      "day_chg_pct": -0.233,
+      "notes": [
+        "notably positive headlines (score +0.35)"
+      ]
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc.",
+      "price": 207.83,
+      "day_chg_pct": 1.011,
+      "notes": [
+        "within 0.6% of its all-time high"
+      ]
+    },
+    {
+      "ticker": "LUNR",
+      "name": "Intuitive Machines, Inc.",
+      "price": 10.11,
+      "day_chg_pct": -0.785,
+      "notes": [
+        "notably positive headlines (score +0.36)"
+      ]
+    },
+    {
+      "ticker": "MNTS",
+      "name": "Momentus Inc.",
+      "price": 1.71,
+      "day_chg_pct": -0.292,
+      "notes": [
+        "notably positive headlines (score +0.44)"
+      ]
+    },
+    {
+      "ticker": "VST",
+      "name": "Vistra Corp.",
+      "price": 147.92,
+      "day_chg_pct": -0.202,
+      "notes": [
+        "notably positive headlines (score +0.38)"
+      ]
+    },
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy Corporation",
+      "price": 217.51,
+      "day_chg_pct": 5.072,
+      "notes": [
+        "notably positive headlines (score +0.44)"
+      ]
+    },
+    {
+      "ticker": "SU",
+      "name": "Suncor Energy Inc.",
+      "price": 67.59,
+      "day_chg_pct": -0.398,
+      "notes": [
+        "notably positive headlines (score +0.59)"
+      ]
+    },
+    {
+      "ticker": "HON",
+      "name": "Honeywell International Inc.",
+      "price": 231.82,
+      "day_chg_pct": 1.183,
+      "notes": [
+        "notably positive headlines (score +0.37)"
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "name": "NextEra Energy, Inc.",
+      "price": 83.53,
+      "day_chg_pct": 0.59,
+      "notes": [
+        "notably positive headlines (score +0.38)"
+      ]
+    },
+    {
+      "ticker": "DUK",
+      "name": "Duke Energy Corporation",
+      "price": 127.59,
+      "day_chg_pct": 0.56,
+      "notes": [
+        "notably positive headlines (score +0.44)"
+      ]
+    },
+    {
+      "ticker": "EME",
+      "name": "EMCOR Group, Inc.",
+      "price": 691.94,
+      "day_chg_pct": 2.134,
+      "notes": [
+        "notably positive headlines (score +0.36)"
+      ]
+    },
+    {
+      "ticker": "UPST",
+      "name": "Upstart Holdings, Inc.",
+      "price": 18.25,
+      "day_chg_pct": 0.165,
+      "notes": [
+        "notably positive headlines (score +0.43)"
+      ]
+    },
+    {
+      "ticker": "PYPL",
+      "name": "PayPal Holdings, Inc.",
+      "price": 56.42,
+      "day_chg_pct": 1.447,
+      "notes": [
+        "notably positive headlines (score +0.54)"
+      ]
+    },
+    {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "price": 440.76,
+      "day_chg_pct": 0.465,
+      "notes": [
+        "within 0.0% of its all-time high"
+      ]
+    },
+    {
+      "ticker": "RIOT",
+      "name": "Riot Platforms, Inc.",
+      "price": 17.81,
+      "day_chg_pct": 3.306,
+      "notes": [
+        "notably negative headlines (score -0.65)"
+      ]
+    },
+    {
+      "ticker": "ISRG",
+      "name": "Intuitive Surgical, Inc.",
+      "price": 436.0,
+      "day_chg_pct": 0.991,
+      "notes": [
+        "notably positive headlines (score +0.37)"
+      ]
+    },
+    {
+      "ticker": "ANET",
+      "name": "Arista Networks, Inc.",
+      "price": 231.83,
+      "day_chg_pct": 2.444,
+      "notes": [
+        "within 0.0% of its all-time high"
+      ]
+    },
+    {
+      "ticker": "TE",
+      "name": "T1 Energy Inc.",
+      "price": 0.558,
+      "day_chg_pct": -1.761,
+      "notes": [
+        "notably positive headlines (score +0.40)"
+      ]
+    },
+    {
+      "ticker": "TXNM",
+      "name": "TXNM Energy, Inc.",
+      "price": 59.19,
+      "day_chg_pct": -0.185,
+      "notes": [
+        "within 0.5% of its all-time high"
+      ]
+    },
+    {
+      "ticker": "BRK-B",
+      "name": "Berkshire Hathaway Inc.",
+      "price": 585.42,
+      "day_chg_pct": 0.214,
+      "notes": [
+        "within 1.3% of its all-time high"
+      ]
+    },
+    {
+      "ticker": "JEPI",
+      "name": "JPMorgan Equity Premium Income ETF",
+      "price": 56.77,
+      "day_chg_pct": 0.603,
+      "notes": [
+        "within 1.9% of its all-time high"
+      ]
+    },
+    {
+      "ticker": "BTCI",
+      "name": "NEOS ETF Trust - NEOS Bitcoin High Income ETF",
+      "price": 18.31,
+      "day_chg_pct": 0.549,
+      "notes": [
+        "notably positive headlines (score +0.61)"
+      ]
+    },
+    {
+      "ticker": "ITOT",
+      "name": "iShares Core S&P Total U.S. Stock Market ETF",
+      "price": 160.35,
+      "day_chg_pct": 0.836,
+      "notes": [
+        "notably positive headlines (score +0.36)"
+      ]
+    },
+    {
+      "ticker": "SCHG",
+      "name": "Schwab U.S. Large-Cap Growth ETF",
+      "price": 33.54,
+      "day_chg_pct": 0.963,
+      "notes": [
+        "notably positive headlines (score +0.39)"
+      ]
+    },
+    {
+      "ticker": "VUG",
+      "name": "Vanguard Morningstar Growth ETF",
+      "price": 82.95,
+      "day_chg_pct": 1.011,
+      "notes": [
+        "notably positive headlines (score +0.50)"
+      ]
+    },
+    {
+      "ticker": "SPYV",
+      "name": "State Street SPDR Portfolio S&P 500 Value ETF",
+      "price": 63.03,
+      "day_chg_pct": 0.59,
+      "notes": [
+        "notably positive headlines (score +0.36)"
+      ]
+    },
+    {
+      "ticker": "VOOG",
+      "name": "Vanguard S&P 500 Growth Index Fund ETF Shares",
+      "price": 77.79,
+      "day_chg_pct": 1.026,
+      "notes": [
+        "notably positive headlines (score +0.54)"
+      ]
+    },
+    {
+      "ticker": "FBT",
+      "name": "First Trust NYSE Arca Biotechnology Index Fund",
+      "price": 286.94,
+      "day_chg_pct": 0.702,
+      "notes": [
+        "within 0.4% of its all-time high"
+      ]
+    },
+    {
+      "ticker": "PJP",
+      "name": "Invesco Pharmaceuticals ETF",
+      "price": 130.78,
+      "day_chg_pct": 0.585,
+      "notes": [
+        "within 1.7% of its all-time high"
       ]
     }
   ],
@@ -362,115 +589,184 @@
   "recommendations": {
     "short_term": [
       {
-        "ticker": "SALQF",
-        "name": "Atlas Salt Inc.",
-        "price": 1.5,
+        "ticker": "STEM",
+        "name": "Stem, Inc.",
+        "price": 0.75,
         "horizons": [
           5,
           10
         ],
         "pred_return_pct": [
-          3.687,
-          8.231
+          10.594,
+          18.138
         ],
         "prob_up": [
-          0.5252,
-          0.5704
+          0.5377,
+          0.5297
         ],
         "avg_rank": 1.0
       },
       {
-        "ticker": "DRO.AX",
-        "name": "DroneShield Limited",
-        "price": 1.57,
+        "ticker": "SALQF",
+        "name": "Atlas Salt Inc.",
+        "price": 1.55,
         "horizons": [
           5,
           10
         ],
         "pred_return_pct": [
-          2.777,
-          5.083
+          4.661,
+          8.657
         ],
         "prob_up": [
-          0.584,
-          0.585
-        ],
-        "avg_rank": 2.0
-      },
-      {
-        "ticker": "SIEGY",
-        "name": "Siemens Aktiengesellschaft",
-        "price": 138.37,
-        "horizons": [
-          5,
-          10
-        ],
-        "pred_return_pct": [
-          0.802,
-          0.489
-        ],
-        "prob_up": [
-          0.6471,
-          0.6721
+          0.4878,
+          0.5508
         ],
         "avg_rank": 3.5
       },
       {
-        "ticker": "UHAL-B",
-        "name": "U-Haul Holding Company",
-        "price": 45.93,
+        "ticker": "BND",
+        "name": "Vanguard Total Bond Market Index Fund ETF Shares",
+        "price": 70.75,
         "horizons": [
           5,
           10
         ],
         "pred_return_pct": [
-          0.867,
-          -0.222
+          0.292,
+          1.471
         ],
         "prob_up": [
-          0.6364,
-          0.6587
+          0.6381,
+          0.7518
         ],
         "avg_rank": 4.0
+      },
+      {
+        "ticker": "TXNM",
+        "name": "TXNM Energy, Inc.",
+        "price": 59.19,
+        "horizons": [
+          5,
+          10
+        ],
+        "pred_return_pct": [
+          0.319,
+          1.1
+        ],
+        "prob_up": [
+          0.6241,
+          0.594
+        ],
+        "avg_rank": 5.0
+      },
+      {
+        "ticker": "DGRO",
+        "name": "iShares Core Dividend Growth ETF",
+        "price": 78.8,
+        "horizons": [
+          5,
+          10
+        ],
+        "pred_return_pct": [
+          0.388,
+          1.558
+        ],
+        "prob_up": [
+          0.6608,
+          0.7016
+        ],
+        "avg_rank": 12.0
       }
     ],
     "long_term": [
       {
         "ticker": "SALQF",
         "name": "Atlas Salt Inc.",
-        "price": 1.5,
+        "price": 1.55,
         "horizon": 200,
-        "pred_return_pct": 55.271,
-        "prob_up": 0.2402,
-        "avg_rank": 1.1666666666666667,
+        "pred_return_pct": 67.839,
+        "prob_up": 0.3937,
+        "avg_rank": 8.0,
         "rank_by_horizon": {
-          "5": 1,
-          "10": 1,
-          "15": 1,
-          "30": 1,
-          "50": 1,
-          "200": 2
+          "5": 2,
+          "10": 5,
+          "15": 8,
+          "30": 2,
+          "50": 5,
+          "200": 26
         }
       },
       {
         "ticker": "DRO.AX",
         "name": "DroneShield Limited",
-        "price": 1.57,
+        "price": 1.535,
         "horizon": 200,
-        "pred_return_pct": 14.413,
-        "prob_up": 0.4511,
-        "avg_rank": 2.1666666666666665,
+        "pred_return_pct": 54.95,
+        "prob_up": 0.5476,
+        "avg_rank": 20.666666666666668,
         "rank_by_horizon": {
-          "5": 2,
-          "10": 2,
-          "15": 2,
-          "30": 2,
-          "50": 2,
-          "200": 3
+          "5": 8,
+          "10": 38,
+          "15": 19,
+          "30": 14,
+          "50": 22,
+          "200": 23
+        }
+      },
+      {
+        "ticker": "IHI",
+        "name": "iShares U.S. Medical Devices ETF",
+        "price": 57.09,
+        "horizon": 200,
+        "pred_return_pct": 10.166,
+        "prob_up": 0.7748,
+        "avg_rank": 24.666666666666668,
+        "rank_by_horizon": {
+          "5": 26,
+          "10": 13,
+          "15": 18,
+          "30": 54,
+          "50": 10,
+          "200": 27
+        }
+      },
+      {
+        "ticker": "EOSE",
+        "name": "Eos Energy Enterprises, Inc.",
+        "price": 1.47,
+        "horizon": 200,
+        "pred_return_pct": 85.432,
+        "prob_up": 0.6322,
+        "avg_rank": 25.666666666666668,
+        "rank_by_horizon": {
+          "5": 123,
+          "10": 8,
+          "15": 3,
+          "30": 5,
+          "50": 4,
+          "200": 11
+        }
+      },
+      {
+        "ticker": "SCHD",
+        "name": "Schwab U.S. Dividend Equity ETF",
+        "price": 34.51,
+        "horizon": 200,
+        "pred_return_pct": 11.697,
+        "prob_up": 0.7777,
+        "avg_rank": 27.166666666666668,
+        "rank_by_horizon": {
+          "5": 13,
+          "10": 24,
+          "15": 25,
+          "30": 59,
+          "50": 20,
+          "200": 22
         }
       }
     ],
-    "universe_size": 9,
+    "universe_size": 286,
     "short_horizons": [
       5,
       10
