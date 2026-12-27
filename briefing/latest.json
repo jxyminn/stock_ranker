@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:40:56.548446+00:00",
+  "generated_at": "2026-12-27T08:51:43.173346+00:00",
   "tickers_covered": 286,
   "tickers_skipped": [
     "IRDM"
@@ -8,6 +8,16 @@
   "is_first_run": false,
   "notable": [
     {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc.",
+      "price": 208.16,
+      "day_chg_pct": 0.159,
+      "notes": [
+        "within 0.4% of its all-time high",
+        "notably positive headlines (score +0.38)"
+      ]
+    },
+    {
       "ticker": "SPYV",
       "name": "State Street SPDR Portfolio S&P 500 Value ETF",
       "price": 63.52,
@@ -15,24 +25,6 @@
       "notes": [
         "within 2.0% of its all-time high",
         "notably positive headlines (score +0.36)"
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple Inc.",
-      "price": 345.67,
-      "day_chg_pct": 0.946,
-      "notes": [
-        "notably positive headlines (score +0.44)"
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon.com, Inc.",
-      "price": 274.21,
-      "day_chg_pct": 0.355,
-      "notes": [
-        "notably positive headlines (score +0.37)"
       ]
     },
     {
@@ -68,7 +60,7 @@
       "price": 27.68,
       "day_chg_pct": 1.022,
       "notes": [
-        "notably positive headlines (score +0.42)"
+        "notably positive headlines (score +0.36)"
       ]
     },
     {
@@ -78,24 +70,6 @@
       "day_chg_pct": 0.392,
       "notes": [
         "within 0.3% of its all-time high"
-      ]
-    },
-    {
-      "ticker": "DELL",
-      "name": "Dell Technologies Inc.",
-      "price": 369.71,
-      "day_chg_pct": 2.478,
-      "notes": [
-        "notably positive headlines (score +0.37)"
-      ]
-    },
-    {
-      "ticker": "FROG",
-      "name": "JFrog Ltd.",
-      "price": 117.46,
-      "day_chg_pct": 0.009,
-      "notes": [
-        "notably positive headlines (score +0.42)"
       ]
     },
     {
@@ -162,21 +136,12 @@
       ]
     },
     {
-      "ticker": "PLTR",
-      "name": "Palantir Technologies Inc.",
-      "price": 208.16,
-      "day_chg_pct": 0.159,
-      "notes": [
-        "within 0.4% of its all-time high"
-      ]
-    },
-    {
       "ticker": "LUNR",
       "name": "Intuitive Machines, Inc.",
       "price": 10.08,
       "day_chg_pct": -0.297,
       "notes": [
-        "notably positive headlines (score +0.36)"
+        "notably positive headlines (score +0.50)"
       ]
     },
     {
@@ -198,12 +163,12 @@
       ]
     },
     {
-      "ticker": "BE",
-      "name": "Bloom Energy Corporation",
-      "price": 212.42,
-      "day_chg_pct": -2.34,
+      "ticker": "CEG",
+      "name": "Constellation Energy Corporation",
+      "price": 280.655,
+      "day_chg_pct": -0.357,
       "notes": [
-        "notably positive headlines (score +0.43)"
+        "notably positive headlines (score +0.46)"
       ]
     },
     {
@@ -252,6 +217,33 @@
       ]
     },
     {
+      "ticker": "IONQ",
+      "name": "IonQ, Inc.",
+      "price": 31.02,
+      "day_chg_pct": -0.609,
+      "notes": [
+        "notably positive headlines (score +0.45)"
+      ]
+    },
+    {
+      "ticker": "QBTS",
+      "name": "D-Wave Quantum Inc.",
+      "price": 9.18,
+      "day_chg_pct": 2.398,
+      "notes": [
+        "notably positive headlines (score +0.39)"
+      ]
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Robinhood Markets, Inc.",
+      "price": 76.64,
+      "day_chg_pct": 1.162,
+      "notes": [
+        "notably positive headlines (score +0.39)"
+      ]
+    },
+    {
       "ticker": "V",
       "name": "Visa Inc.",
       "price": 447.41,
@@ -261,21 +253,21 @@
       ]
     },
     {
+      "ticker": "CPNG",
+      "name": "Coupang, Inc.",
+      "price": 18.44,
+      "day_chg_pct": 1.654,
+      "notes": [
+        "notably positive headlines (score +0.37)"
+      ]
+    },
+    {
       "ticker": "NU",
       "name": "Nu Holdings Ltd.",
       "price": 13.41,
       "day_chg_pct": 1.284,
       "notes": [
-        "notably positive headlines (score +0.53)"
-      ]
-    },
-    {
-      "ticker": "MRNA",
-      "name": "Moderna, Inc.",
-      "price": 250.86,
-      "day_chg_pct": -0.5,
-      "notes": [
-        "notably positive headlines (score +0.42)"
+        "notably positive headlines (score +0.58)"
       ]
     },
     {
@@ -369,6 +361,15 @@
       ]
     },
     {
+      "ticker": "SPY",
+      "name": "State Street SPDR S&P 500 ETF Trust",
+      "price": 740.23,
+      "day_chg_pct": 0.788,
+      "notes": [
+        "notably positive headlines (score +0.37)"
+      ]
+    },
+    {
       "ticker": "ITOT",
       "name": "iShares Core S&P Total U.S. Stock Market ETF",
       "price": 161.53,
@@ -402,6 +403,15 @@
       "day_chg_pct": 0.759,
       "notes": [
         "notably positive headlines (score +0.42)"
+      ]
+    },
+    {
+      "ticker": "VTV",
+      "name": "Vanguard Morningstar Value ETF",
+      "price": 223.33,
+      "day_chg_pct": 0.785,
+      "notes": [
+        "notably positive headlines (score +0.41)"
       ]
     },
     {
@@ -443,20 +453,20 @@
   ],
   "track_record": {
     "5": {
-      "n_resolved": 2003,
-      "direction_accuracy": 0.433,
-      "classifier_accuracy": 0.48,
+      "n_resolved": 2007,
+      "direction_accuracy": 0.432,
+      "classifier_accuracy": 0.479,
       "mean_abs_error_pp": 7.2,
-      "mean_predicted_pct": -0.23,
-      "mean_actual_pct": -0.6
+      "mean_predicted_pct": -0.24,
+      "mean_actual_pct": -0.58
     },
     "10": {
-      "n_resolved": 1070,
-      "direction_accuracy": 0.469,
-      "classifier_accuracy": 0.542,
-      "mean_abs_error_pp": 8.8,
-      "mean_predicted_pct": -0.33,
-      "mean_actual_pct": -1.54
+      "n_resolved": 1142,
+      "direction_accuracy": 0.483,
+      "classifier_accuracy": 0.556,
+      "mean_abs_error_pp": 8.64,
+      "mean_predicted_pct": -0.26,
+      "mean_actual_pct": -1.16
     },
     "15": {
       "n_resolved": 574,
@@ -551,20 +561,20 @@
         "avg_rank": 4.0
       },
       {
-        "ticker": "AGG",
-        "name": "iShares Core U.S. Aggregate Bond ETF",
-        "price": 95.39,
+        "ticker": "SCHZ",
+        "name": "Schwab U.S. Aggregate Bond ETF",
+        "price": 22.29,
         "horizons": [
           5,
           10
         ],
         "pred_return_pct": [
-          0.119,
-          1.624
+          0.13,
+          1.671
         ],
         "prob_up": [
-          0.7035,
-          0.8506
+          0.6744,
+          0.8114
         ],
         "avg_rank": 4.5
       }
