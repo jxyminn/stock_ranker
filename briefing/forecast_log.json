@@ -9193,38 +9193,6 @@
       "logged_at": "2026-12-11"
     },
     {
-      "ticker": "AIXA.DE",
-      "horizon": 10,
-      "price_at_log": 29.19,
-      "pred_return_pct": 0.935,
-      "prob_up": 0.5838,
-      "logged_at": "2026-12-12"
-    },
-    {
-      "ticker": "BESI.AS",
-      "horizon": 10,
-      "price_at_log": 136.2,
-      "pred_return_pct": 2.52,
-      "prob_up": 0.5485,
-      "logged_at": "2026-12-12"
-    },
-    {
-      "ticker": "IQE.L",
-      "horizon": 10,
-      "price_at_log": 26.55,
-      "pred_return_pct": 5.082,
-      "prob_up": 0.6101,
-      "logged_at": "2026-12-12"
-    },
-    {
-      "ticker": "LPK.DE",
-      "horizon": 10,
-      "price_at_log": 7.94,
-      "pred_return_pct": 0.587,
-      "prob_up": 0.5746,
-      "logged_at": "2026-12-12"
-    },
-    {
       "ticker": "SNDK",
       "horizon": 10,
       "price_at_log": 92.01,
@@ -9239,14 +9207,6 @@
       "pred_return_pct": 0.497,
       "prob_up": 0.5122,
       "logged_at": "2026-12-17"
-    },
-    {
-      "ticker": "SNDK",
-      "horizon": 5,
-      "price_at_log": 92.32,
-      "pred_return_pct": -1.883,
-      "prob_up": 0.3827,
-      "logged_at": "2026-12-19"
     },
     {
       "ticker": "AAPL",
@@ -13775,6 +13735,46 @@
       "pred_return_pct": 1.636,
       "prob_up": 0.6861,
       "logged_at": "2026-12-27"
+    },
+    {
+      "ticker": "SNDK",
+      "horizon": 5,
+      "price_at_log": 87.46,
+      "pred_return_pct": 0.924,
+      "prob_up": 0.4783,
+      "logged_at": "2026-12-28"
+    },
+    {
+      "ticker": "AIXA.DE",
+      "horizon": 10,
+      "price_at_log": 30.23,
+      "pred_return_pct": 2.855,
+      "prob_up": 0.5586,
+      "logged_at": "2026-12-28"
+    },
+    {
+      "ticker": "BESI.AS",
+      "horizon": 10,
+      "price_at_log": 140.4,
+      "pred_return_pct": 1.64,
+      "prob_up": 0.5973,
+      "logged_at": "2026-12-28"
+    },
+    {
+      "ticker": "IQE.L",
+      "horizon": 10,
+      "price_at_log": 31.9,
+      "pred_return_pct": 4.238,
+      "prob_up": 0.5474,
+      "logged_at": "2026-12-28"
+    },
+    {
+      "ticker": "LPK.DE",
+      "horizon": 10,
+      "price_at_log": 8.68,
+      "pred_return_pct": 4.282,
+      "prob_up": 0.5236,
+      "logged_at": "2026-12-28"
     }
   ],
   "resolved": [
@@ -65907,6 +65907,71 @@
       "actual_return_pct": 0.238,
       "direction_correct": false,
       "classifier_correct": false
+    },
+    {
+      "ticker": "AIXA.DE",
+      "horizon": 10,
+      "price_at_log": 29.19,
+      "pred_return_pct": 0.935,
+      "prob_up": 0.5838,
+      "logged_at": "2026-12-12",
+      "resolved_at": "2026-12-28",
+      "price_at_resolution": 30.23,
+      "actual_return_pct": 3.563,
+      "direction_correct": true,
+      "classifier_correct": true
+    },
+    {
+      "ticker": "BESI.AS",
+      "horizon": 10,
+      "price_at_log": 136.2,
+      "pred_return_pct": 2.52,
+      "prob_up": 0.5485,
+      "logged_at": "2026-12-12",
+      "resolved_at": "2026-12-28",
+      "price_at_resolution": 140.4,
+      "actual_return_pct": 3.084,
+      "direction_correct": true,
+      "classifier_correct": true
+    },
+    {
+      "ticker": "IQE.L",
+      "horizon": 10,
+      "price_at_log": 26.55,
+      "pred_return_pct": 5.082,
+      "prob_up": 0.6101,
+      "logged_at": "2026-12-12",
+      "resolved_at": "2026-12-28",
+      "price_at_resolution": 31.9,
+      "actual_return_pct": 20.151,
+      "direction_correct": true,
+      "classifier_correct": true
+    },
+    {
+      "ticker": "LPK.DE",
+      "horizon": 10,
+      "price_at_log": 7.94,
+      "pred_return_pct": 0.587,
+      "prob_up": 0.5746,
+      "logged_at": "2026-12-12",
+      "resolved_at": "2026-12-28",
+      "price_at_resolution": 8.68,
+      "actual_return_pct": 9.32,
+      "direction_correct": true,
+      "classifier_correct": true
+    },
+    {
+      "ticker": "SNDK",
+      "horizon": 5,
+      "price_at_log": 92.32,
+      "pred_return_pct": -1.883,
+      "prob_up": 0.3827,
+      "logged_at": "2026-12-19",
+      "resolved_at": "2026-12-28",
+      "price_at_resolution": 87.46,
+      "actual_return_pct": -5.264,
+      "direction_correct": true,
+      "classifier_correct": true
     }
   ]
 }
